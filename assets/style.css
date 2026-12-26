@@ -42,7 +42,7 @@ button.btn{border:0;font-family:inherit;line-height:inherit;cursor:pointer}
 .btn.plain{background:none;color:var(--pen);box-shadow:inset 0 0 0 1px var(--pen)}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
 .feed-url{color:var(--soft);font-size:.92rem}
-.qr{display:block;border:1px solid var(--line);border-radius:8px}
+.qr{display:block}
 .column{max-width:42rem;margin:0 auto}
 .read{display:grid;grid-template-columns:1fr minmax(0,42rem) 1fr;padding-top:3rem}
 .read article{grid-column:2;grid-row:1}
