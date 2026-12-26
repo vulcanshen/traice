@@ -1,6 +1,7 @@
 title: trAIce
 url: https://vulcanshen.github.io
 baseurl: /traice
+timezone: Asia/Taipei
 collections:
   interviews:
     output: true

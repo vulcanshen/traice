@@ -1,0 +1,19 @@
+{% assign t = site.data.i18n[page.lang] %}{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ t.code }}">
+<title>{{ site.title }}</title>
+<subtitle>{{ t.tagline | xml_escape }}</subtitle>
+<id>{{ page.url | absolute_url }}</id>
+<link rel="self" type="application/atom+xml" href="{{ page.url | absolute_url }}"/>
+<link rel="alternate" type="text/html" href="{{ t.root | absolute_url }}"/>
+<updated>{{ items.first.added | date_to_xmlschema }}</updated>
+<author><name>{{ site.title }}</name></author>
+{% for item in items limit: 20 %}<entry>
+<title>{{ item.title | xml_escape }}</title>
+<id>{{ item.url | absolute_url }}</id>
+<link rel="alternate" type="text/html" href="{{ item.url | absolute_url }}"/>
+<published>{{ item.added | date_to_xmlschema }}</published>
+<updated>{{ item.added | date_to_xmlschema }}</updated>
+<summary>{{ item.people | join: t.sep | xml_escape }}, {{ item.show | xml_escape }}{{ t.colon }}{{ item.about | xml_escape }}</summary>
+<content type="html">{% capture body %}<p>{{ item.open }}</p>{{ item.content | markdownify }}<p>{{ t.ask }}{{ t.colon }}{{ item.ask }}</p>{% endcapture %}{{ body | xml_escape }}</content>
+</entry>
+{% endfor %}</feed>
