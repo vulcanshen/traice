@@ -9,19 +9,28 @@ layout: default
   <p><a class="btn" href="https://www.youtube.com/watch?v={{ page.video }}">{{ t.watch }}</a></p>
   <p class="open">{{ page.open }}</p>
   <div class="body">{{ content }}</div>
+</article>
+</div>
+<div class="column">
   <section class="ask">
     <h2>{{ t.ask }}</h2>
     <p>{{ page.ask }}</p>
-    <a class="btn" href="https://github.com/vulcanshen/traice/discussions/new?category=general&title={{ page.title | url_encode }}">{{ t.reply }}</a>
+    <p class="note">{{ t.reply_note }}</p>
   </section>
-</article>
-</div>
+  <script src="https://giscus.app/client.js"
+    data-repo="vulcanshen/traice" data-repo-id="R_kgDOWigw9A"
+    data-category="Announcements" data-category-id="DIC_kwDOWigw9M4DOavH"
+    data-mapping="specific" data-term="{{ page.slug }}" data-strict="1"
+    data-reactions-enabled="0" data-emit-metadata="0" data-input-position="top"
+    data-theme="{{ '/assets/giscus.css' | absolute_url }}" data-lang="{{ t.giscus }}" data-loading="lazy"
+    crossorigin="anonymous" async></script>
 <section class="more">
   <h2>{{ t.next }}</h2>
   <div class="grid">{% assign shown = 0 %}{% for item in items %}{% if item.url != page.url and shown < 2 %}{% assign shown = shown | plus: 1 %}
 {% include card.html item=item t=t %}{% endif %}{% endfor %}
   </div>
 </section>
+</div>
 <script>
 const heads=document.querySelectorAll('.body h2'),toc=document.querySelector('.toc');
 heads.forEach((h,i)=>{h.id='s'+i;const a=document.createElement('a');a.href='#s'+i;a.textContent=h.textContent;const li=document.createElement('li');li.append(a);toc.querySelector('ul').append(li)});

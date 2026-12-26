@@ -14,7 +14,7 @@ The newest tool, the newest agent, or which model just beat which. That news is 
 
 ## How to read it
 
-Pick a question you have wondered about too, and take your time. Each piece ends with a question for you. There is no right answer, and there is a link if you'd like to write down what you think.
+Pick a question you have wondered about too, and take your time. Each piece ends with a question for you. There is no right answer, and you can leave a comment below it if you'd like to share what you think.
 
 ## How it's made
 

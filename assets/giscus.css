@@ -1,0 +1,22 @@
+/* Theme for the giscus comment frame. Colours mirror assets/style.css. */
+@import url("https://giscus.app/themes/preferred_color_scheme.css");
+@import url("https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Literata:opsz,wght@7..72,400..700&display=swap");
+main{--paper:#f5f2ea;--sheet:#fcfaf5;--ink:#2a2926;--soft:#68645b;--line:#dfd9cb;--pen:#28507a;--on-pen:#fff}
+@media (prefers-color-scheme:dark){main{--paper:#1c1b19;--sheet:#252421;--ink:#e6e2d9;--soft:#a7a196;--line:#3a3833;--pen:#9dc0e4;--on-pen:#16202b}}
+main{
+--pen-soft:color-mix(in srgb,var(--pen) 12%,var(--sheet));--pen-hover:color-mix(in srgb,var(--pen) 88%,var(--ink));
+--color-fg-default:var(--ink);--color-fg-muted:var(--soft);--color-fg-subtle:var(--soft);
+--color-canvas-default:var(--sheet);--color-canvas-overlay:var(--sheet);--color-canvas-inset:var(--paper);--color-canvas-subtle:var(--paper);
+--color-border-default:var(--line);--color-border-muted:var(--line);--color-neutral-muted:var(--line);
+--color-accent-fg:var(--pen);--color-accent-emphasis:var(--pen);--color-accent-muted:var(--pen);--color-accent-subtle:var(--pen-soft);
+--color-btn-text:var(--ink);--color-btn-bg:var(--sheet);--color-btn-border:var(--line);--color-btn-shadow:none;--color-btn-inset-shadow:none;
+--color-btn-hover-bg:var(--pen-soft);--color-btn-hover-border:var(--line);--color-btn-active-bg:var(--pen-soft);--color-btn-active-border:var(--line);--color-btn-selected-bg:var(--pen-soft);
+--color-btn-primary-text:var(--on-pen);--color-btn-primary-bg:var(--pen);--color-btn-primary-border:transparent;--color-btn-primary-shadow:none;--color-btn-primary-inset-shadow:none;
+--color-btn-primary-hover-bg:var(--pen-hover);--color-btn-primary-hover-border:transparent;--color-btn-primary-selected-bg:var(--pen-hover);--color-btn-primary-selected-shadow:none;
+--color-btn-primary-disabled-text:var(--on-pen);--color-btn-primary-disabled-bg:color-mix(in srgb,var(--pen) 50%,var(--sheet));--color-btn-primary-disabled-border:transparent;
+--color-action-list-item-default-hover-bg:var(--pen-soft);--color-segmented-control-bg:var(--paper);--color-segmented-control-button-bg:var(--sheet);--color-segmented-control-button-selected-border:var(--line);
+--color-primer-shadow-inset:none;--color-social-reaction-bg-hover:var(--pen-soft);--color-social-reaction-bg-reacted-hover:var(--pen-soft)
+}
+main,main :is(button,textarea,input,.markdown){font-family:"LXGW WenKai TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main:lang(en),main:lang(en) :is(button,textarea,input,.markdown){font-family:Literata,"LXGW WenKai TC",Georgia,serif}
+main :is(textarea,.markdown){font-size:1rem;line-height:1.8}
