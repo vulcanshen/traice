@@ -1,5 +1,9 @@
 zh:
   code: zh-Hant
+  locale: zh_TW
+  interview: 訪談
+  colon: ：
+  description: 整理 Boris Cherny、Andrej Karpathy 等人談 AI 的訪談：他們經歷了什麼、想了什麼，才得到現在的想法。附時間碼，中英文對照。
   root: /
   tagline: 人們用過 AI 之後，留下的思考軌跡
   intro: 這裡沒有最新工具，也沒有哪個模型又贏了誰。只有一些人，用了很久、想了很久，然後說出來的話。挑一篇你也想過的問題，慢慢讀。
@@ -19,6 +23,10 @@ zh:
   footer: AI 協助整理的摘要，不是官方內容，可能有錯。引用前請看原片。
 en:
   code: en
+  locale: en_US
+  interview: interview
+  colon: ": "
+  description: "Interviews with Boris Cherny, Andrej Karpathy and others about living with AI: what they went through, what they concluded, and why. With timestamps, in English and Chinese."
   root: /en/
   tagline: The traces of thought people leave after living with AI
   intro: You won't find the latest tools here, or which model just beat which. You'll find people who have used AI for a long time, thought about it for a long time, and then said something. Pick a question you've wondered about too, and take your time.

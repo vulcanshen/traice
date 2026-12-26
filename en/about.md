@@ -1,5 +1,6 @@
 ---
 title: About
+description: What trAIce is, which interviews it includes and leaves out, and how each piece is made.
 permalink: /en/about/
 ---
 # About trAIce
