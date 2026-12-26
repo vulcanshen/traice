@@ -59,7 +59,9 @@ blockquote p:first-child{font-family:Literata,"LXGW WenKai TC",Georgia,serif;fon
 blockquote p+p{margin-top:.4rem!important;color:var(--soft)}
 .ask{margin:3.5rem 0 0;padding:1.5rem 1.75rem 1.75rem;border-radius:8px;background:color-mix(in srgb,var(--pen) 9%,var(--paper))}
 .ask h2{margin:0;font-size:1.05rem}
-.ask p{margin:.4rem 0 1.1rem;font-size:1.15rem}
+.ask p{margin:.4rem 0 0;font-size:1.15rem}
+.ask .note{margin-top:.8rem;color:var(--soft);font-size:.92rem}
+.giscus{margin-top:1.5rem}
 .more{margin-top:4rem}
 .more>h2{font-size:1.3rem}
 .list{list-style:none;padding:0;max-width:46rem}
