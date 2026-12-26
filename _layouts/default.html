@@ -3,13 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.about | default: t.tagline | escape }}">
-<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
-<meta property="og:description" content="{{ page.about | default: t.tagline | escape }}">
-<link rel="alternate" hreflang="zh-Hant" href="{{ zh_url | absolute_url }}">
-<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
-<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}">
+{% include seo.html %}<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Literata:opsz,wght@7..72,400..700&display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">

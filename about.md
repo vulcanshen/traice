@@ -1,5 +1,6 @@
 ---
 title: 關於
+description: trAIce 是什麼、收錄哪些訪談、不收什麼，以及內容怎麼整理出來的。
 permalink: /about/
 ---
 # 關於 trAIce
