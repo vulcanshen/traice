@@ -38,13 +38,14 @@ dt{color:var(--soft);font-size:.88rem;line-height:1.5}
 dd{margin:0}
 .btn{display:inline-block;padding:.5rem 1.1rem;border-radius:6px;background:var(--pen);color:var(--on-pen);text-decoration:none;font-size:.98rem}
 .btn:hover{filter:brightness(1.12)}
-.read{display:grid;grid-template-columns:minmax(0,42rem) 13rem;justify-content:space-between;gap:3rem;padding-top:3rem}
-.read article{grid-column:1;grid-row:1}
-.toc{grid-column:2;grid-row:1}
-.toc nav{position:sticky;top:6rem;font-size:.95rem}
+.column{max-width:42rem;margin:0 auto}
+.read{display:grid;grid-template-columns:1fr minmax(0,42rem) 1fr;padding-top:3rem}
+.read article{grid-column:2;grid-row:1}
+.toc{grid-column:3;grid-row:1;padding-left:2.5rem}
+.toc nav{position:sticky;top:6rem;font-size:.88rem}
 .toc p{margin:0 0 .4rem;color:var(--soft)}
 .toc ul{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
-.toc a{display:block;padding:.35rem 0 .35rem 1rem;color:var(--ink);text-decoration:none}
+.toc a{display:block;padding:.3rem 0 .3rem .9rem;color:var(--soft);text-decoration:none}
 .toc a:hover{color:var(--pen)}
 .read h1{font-size:clamp(1.7rem,4vw,2.25rem);margin:0 0 1rem}
 .open{margin:2rem 0;font-size:1.2rem}
@@ -64,14 +65,14 @@ blockquote p+p{margin-top:.4rem!important;color:var(--soft)}
 .giscus{margin-top:1.5rem}
 .more{margin-top:4rem}
 .more>h2{font-size:1.3rem}
-.list{list-style:none;padding:0;max-width:46rem}
+.list{list-style:none;padding:0;max-width:42rem}
 .list a{display:inline-block;font-size:1.1rem}
 .list li{padding:1rem 0;border-top:1px solid var(--line)}
 .list .meta{display:block}
 main>h1{margin-top:3rem}
-main>:is(p,ul,h2){max-width:42rem}
+main>:is(h1,h2,p,ul){max-width:42rem;margin-left:auto;margin-right:auto}
 footer{margin-top:4.5rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
-@media (max-width:60rem){.read{display:block;padding-top:2rem}.toc nav{position:static;margin-bottom:2rem}}
+@media (max-width:70rem){.read{display:block;max-width:42rem;margin:0 auto;padding-top:2rem}.toc{padding:0}.toc nav{position:static;margin-bottom:2rem}}
 @media (max-width:40rem){.wrap{padding-left:1.1rem;padding-right:1.1rem}.hero{padding:2.5rem 0 2rem}.top nav a{padding:.4rem .55rem}.top nav{margin-left:-.55rem}.card{padding:1.3rem 1.25rem 1rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 h1,.card h2{word-break:keep-all}
