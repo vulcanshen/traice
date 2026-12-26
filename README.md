@@ -1,6 +1,6 @@
 # trAIce
 
-人們用過 AI 之後，留下的思考軌跡。長期使用 AI 的人的訪談，拆解成可以慢慢讀的短文，有繁體中文和英文。
+人們用過 AI 之後，留下的思考軌跡。長期使用 AI 的人的訪談和文章，拆解成可以慢慢讀的短文，有繁體中文和英文。
 
 Interviews with people who have lived with AI for a long time, broken down into short pieces to read slowly. In Traditional Chinese and English.
 
