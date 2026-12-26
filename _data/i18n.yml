@@ -8,7 +8,9 @@ zh:
   tagline: 人們用過 AI 之後，留下的思考軌跡
   intro: 這裡沒有最新工具，也沒有哪個模型又贏了誰。只有一些人，用了很久、想了很久，然後說出來的話。挑一篇你也想過的問題，慢慢讀。
   all: 全部文章
+  nav_all: 全部文章
   about: 關於
+  subscribe: 訂閱
   switch: English
   detail: 閱讀全文
   points: 先看重點
@@ -36,8 +38,10 @@ en:
   tagline: The traces of thought people leave after living with AI
   intro: You won't find the latest tools here, or which model just beat which. You'll find people who have used AI for a long time, thought about it for a long time, and then said something. Pick a question you've wondered about too, and take your time.
   all: All articles
+  nav_all: Articles
   about: About
-  switch: 繁體中文
+  subscribe: Subscribe
+  switch: 中文
   detail: Read more
   points: Key points
   toc: In this piece
