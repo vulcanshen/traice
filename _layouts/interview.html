@@ -5,8 +5,8 @@ layout: default
 <aside class="toc" hidden><nav aria-label="{{ t.toc }}"><p>{{ t.toc }}</p><ul></ul></nav></aside>
 <article>
   <h1>{{ page.title }}</h1>
-  <p class="meta">{{ page.people | join: t.sep }}<br>{{ page.show }}, {{ page.date | date: "%Y-%m-%d" }}, {{ page.length }}</p>
-  <p><a class="btn" href="https://www.youtube.com/watch?v={{ page.video }}">{{ t.watch }}</a></p>
+  <p class="meta">{{ page.people | join: t.sep }}<br>{{ page.show }}, {{ page.date | date: "%Y-%m-%d" }}{% if page.length %}, {{ page.length }}{% endif %}</p>
+  <p><a class="btn" href="{% if page.link %}{{ page.link }}{% else %}https://www.youtube.com/watch?v={{ page.video }}{% endif %}">{% if page.link %}{{ t.source }}{% else %}{{ t.watch }}{% endif %}</a></p>
   <p class="open">{{ page.open }}</p>
   <div class="body">{{ content }}</div>
 </article>

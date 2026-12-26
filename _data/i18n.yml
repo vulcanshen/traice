@@ -3,7 +3,7 @@ zh:
   locale: zh_TW
   interview: 訪談
   colon: ：
-  description: 整理 Boris Cherny、Andrej Karpathy 等人談 AI 的訪談：他們經歷了什麼、想了什麼，才得到現在的想法。附時間碼，中英文對照。
+  description: 整理 Boris Cherny、Andrej Karpathy 等人談 AI 的訪談和文章：他們經歷了什麼、想了什麼，才得到現在的想法。附原始出處，中英文對照。
   root: /
   tagline: 人們用過 AI 之後，留下的思考軌跡
   intro: 這裡沒有最新工具，也沒有哪個模型又贏了誰。只有一些人，用了很久、想了很久，然後說出來的話。挑一篇你也想過的問題，慢慢讀。
@@ -14,6 +14,7 @@ zh:
   points: 先看重點
   toc: 這一篇裡
   watch: 看原片
+  source: 看原始來源
   for: 適合你，如果
   sep: 、
   ask: 換你想想
@@ -21,13 +22,13 @@ zh:
   giscus: zh-TW
   next: 接著讀
   rss: 用 RSS 訂閱新文章
-  footer: AI 協助整理的摘要，不是官方內容，可能有錯。引用前請看原片。
+  footer: AI 協助整理的摘要，不是官方內容，可能有錯。引用前請看原始來源。
 en:
   code: en
   locale: en_US
   interview: interview
   colon: ": "
-  description: "Interviews with Boris Cherny, Andrej Karpathy and others about living with AI: what they went through, what they concluded, and why. With timestamps, in English and Chinese."
+  description: "Interviews with and writing by Boris Cherny, Andrej Karpathy and others about living with AI: what they went through, what they concluded, and why. With links to the sources, in English and Chinese."
   root: /en/
   tagline: The traces of thought people leave after living with AI
   intro: You won't find the latest tools here, or which model just beat which. You'll find people who have used AI for a long time, thought about it for a long time, and then said something. Pick a question you've wondered about too, and take your time.
@@ -38,6 +39,7 @@ en:
   points: Key points
   toc: In this piece
   watch: Watch the original
+  source: Go to the original
   for: "This one is for you if "
   sep: ", "
   ask: Your turn
@@ -45,4 +47,4 @@ en:
   giscus: en
   next: Read next
   rss: Follow new pieces by RSS
-  footer: Unofficial summaries, prepared with help from AI. They may contain mistakes, so check the original video before quoting.
+  footer: Unofficial summaries, prepared with help from AI. They may contain mistakes, so check the original source before quoting.

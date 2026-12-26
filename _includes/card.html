@@ -1,6 +1,6 @@
 <article class="card">
   <h2><a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></h2>
-  <p class="meta">{{ include.item.people | join: include.t.sep }}<br>{{ include.item.show }}, {{ include.item.length }}</p>
+  <p class="meta">{{ include.item.people | join: include.t.sep }}<br>{{ include.item.show }}{% if include.item.length %}, {{ include.item.length }}{% endif %}</p>
   <p>{{ include.item.about }}</p>
   <details>
     <summary>{{ include.t.points }}</summary>

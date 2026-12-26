@@ -1,13 +1,13 @@
 ---
 title: About
-description: What trAIce is, which interviews it includes and leaves out, and how each piece is made.
+description: What trAIce is, what it includes and leaves out, and how each piece is made.
 permalink: /en/about/
 ---
 # About trAIce
 
 trAIce is pronounced "trace," with AI in the middle. It follows the traces of thought people leave after living with AI.
 
-This site breaks down interviews with people who have used AI for a long time. It only includes **ideas that came from careful thought or first-hand experience**. Every interview has to answer one question: what did this person do or think through to reach this conclusion?
+This site breaks down what people who have used AI for a long time have said and written about it, in interviews, talks, podcasts and their own articles. It only includes **ideas that came from careful thought or first-hand experience**. Every piece has to answer one question: what did this person do or think through to reach this conclusion?
 
 ## What you won't find here
 
@@ -19,6 +19,6 @@ Pick a question you have wondered about too, and take your time. Each piece ends
 
 ## How it's made
 
-AI helps find, translate and summarize the interviews, and a person reviews each one before it is published. Every point has a timestamp so you can check it against the original. Only summaries and short quotes appear here. Copyright belongs to the speakers and the shows.
+AI helps find, translate and summarize the material, and a person reviews each piece before it is published. Every point links to its source, with a timestamp for video, so you can check it against the original. Only summaries and short quotes appear here. Copyright belongs to the original authors and publishers.
 
 Spotted a mistake? Please [open an issue on GitHub](https://github.com/vulcanshen/traice/issues).
