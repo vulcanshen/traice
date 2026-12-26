@@ -13,12 +13,13 @@
 <header class="top"><div class="wrap">
   <a class="mark" href="{{ t.root | relative_url }}">tr<b>AI</b>ce</a>
   <nav>
-    {% assign all_url = t.root | append: 'archive/' %}{% assign about_url = t.root | append: 'about/' %}<a href="{{ all_url | relative_url }}"{% if page.url == all_url %} aria-current="page"{% endif %}>{{ t.all }}</a>
+    {% assign all_url = t.root | append: 'archive/' %}{% assign about_url = t.root | append: 'about/' %}{% assign sub_url = t.root | append: 'subscribe/' %}<a href="{{ all_url | relative_url }}"{% if page.url == all_url %} aria-current="page"{% endif %}>{{ t.nav_all }}</a>
     <a href="{{ about_url | relative_url }}"{% if page.url == about_url %} aria-current="page"{% endif %}>{{ t.about }}</a>
+    <a href="{{ sub_url | relative_url }}"{% if page.url == sub_url %} aria-current="page"{% endif %}>{{ t.subscribe }}</a>
     <a class="lang" href="{{ other | relative_url }}">{{ t.switch }}</a>
   </nav>
 </div></header>
 <main class="wrap">{{ content }}</main>
-<footer><div class="wrap"><a href="{{ t.root | append: 'subscribe/' | relative_url }}">{{ t.rss }}</a><br>{{ t.footer }}</div></footer>
+<footer><div class="wrap"><a href="{{ sub_url | relative_url }}">{{ t.rss }}</a><br>{{ t.footer }}</div></footer>
 </body>
 </html>

@@ -15,7 +15,7 @@ body:lang(en){font-family:Literata,"LXGW WenKai TC",Georgia,serif;font-size:1.12
 .mark{font-family:Literata,Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none}
 .mark b{color:var(--pen)}
 .top nav{display:flex;align-items:center;gap:.25rem;font-size:.95rem}
-.top nav a{padding:.4rem .7rem;border-radius:6px;color:var(--ink);text-decoration:none}
+.top nav a{white-space:nowrap;padding:.4rem .7rem;border-radius:6px;color:var(--ink);text-decoration:none}
 .top nav a:hover,.top nav a[aria-current]{background:color-mix(in srgb,var(--pen) 11%,transparent);color:var(--pen)}
 .top nav .lang{border:1px solid var(--line);margin-left:.4rem}
 .hero{padding:4rem 0 2.75rem}
@@ -78,6 +78,6 @@ main>h1{margin-top:3rem}
 main>:is(h1,h2,p,ul,ol){max-width:42rem;margin-left:auto;margin-right:auto}
 footer{margin-top:4.5rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem}
 @media (max-width:70rem){.read{display:block;max-width:42rem;margin:0 auto;padding-top:2rem}.toc{display:none}}
-@media (max-width:40rem){.wrap{padding-left:1.1rem;padding-right:1.1rem}.hero{padding:2.5rem 0 2rem}.top nav a{padding:.4rem .55rem}.top nav{margin-left:-.55rem}.card{padding:1.3rem 1.25rem 1rem}}
+@media (max-width:40rem){.wrap{padding-left:1.1rem;padding-right:1.1rem}.hero{padding:2.5rem 0 2rem}.top .wrap{column-gap:.5rem}.top nav{gap:0;margin-left:-.4rem;font-size:.88rem}.top nav a{padding:.4rem}.top nav .lang{padding:.4rem .55rem;margin-left:.3rem}.card{padding:1.3rem 1.25rem 1rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 h1,.card h2{word-break:keep-all}
