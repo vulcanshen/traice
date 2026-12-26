@@ -21,4 +21,4 @@ RSS is a way for a website to announce new articles. You add the address above t
 
 Reading on a computer? Scan this code with your phone to open this page there.
 
-![QR code for the trAIce subscribe page]({{ "/assets/qr-en.png" | relative_url }}){: .qr width="280" height="280"}
+<p><picture><source srcset="{{ '/assets/qr-en-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)"><img class="qr" src="{{ '/assets/qr-en-light.png' | relative_url }}" alt="QR code for the trAIce subscribe page" width="240" height="240"></picture></p>

@@ -21,4 +21,4 @@ RSS 是網站用來通知「有新文章」的一種方式。你需要一個閱�
 
 正在用電腦看的話，拿手機掃一下，就會在手機上打開這一頁。
 
-![trAIce 訂閱頁的 QR code]({{ "/assets/qr-zh.png" | relative_url }}){: .qr width="280" height="280"}
+<p><picture><source srcset="{{ '/assets/qr-zh-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)"><img class="qr" src="{{ '/assets/qr-zh-light.png' | relative_url }}" alt="trAIce 訂閱頁的 QR code" width="240" height="240"></picture></p>
