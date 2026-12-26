@@ -22,6 +22,9 @@ zh:
   giscus: zh-TW
   next: 接著讀
   rss: 用 RSS 訂閱新文章
+  sub_open: 用閱讀 app 開啟
+  sub_copy: 複製 RSS 網址
+  sub_copied: 已複製
   footer: AI 協助整理的摘要，不是官方內容，可能有錯。引用前請看原始來源。
 en:
   code: en
@@ -47,4 +50,7 @@ en:
   giscus: en
   next: Read next
   rss: Follow new pieces by RSS
+  sub_open: Open in a reader app
+  sub_copy: Copy the RSS address
+  sub_copied: Copied
   footer: Unofficial summaries, prepared with help from AI. They may contain mistakes, so check the original source before quoting.

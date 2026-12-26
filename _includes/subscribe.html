@@ -1,0 +1,6 @@
+{% assign t = site.data.i18n[page.lang] %}{% assign feed = t.root | append: "feed.xml" | absolute_url %}<p class="actions"><a class="btn" href="feed:{{ feed }}">{{ t.sub_open }}</a> <button class="btn plain" type="button" data-copy="{{ feed }}" data-done="{{ t.sub_copied }}" hidden>{{ t.sub_copy }}</button></p>
+<p class="feed-url"><code>{{ feed }}</code></p>
+<script>
+const copy=document.querySelector("[data-copy]"),label=copy.textContent;
+if(navigator.clipboard){copy.hidden=false;copy.onclick=()=>navigator.clipboard.writeText(copy.dataset.copy).then(()=>{copy.textContent=copy.dataset.done;setTimeout(()=>copy.textContent=label,2000)})}
+</script>

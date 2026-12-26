@@ -1,0 +1,24 @@
+---
+title: 訂閱
+description: 用 RSS 訂閱 trAIce，有新文章時，閱讀 app 會自動收到。不用註冊，也不用留 email。
+permalink: /subscribe/
+---
+# 訂閱 trAIce
+
+有新文章時，你的閱讀 app 會自動收到。不用註冊，也不用留 email，不想看了隨時可以取消。
+
+{% include subscribe.html %}
+
+## 第一次用 RSS？
+
+RSS 是網站用來通知「有新文章」的一種方式。你需要一個閱讀 app，把上面的網址加進去，之後它就會自己去看有沒有更新。
+
+1. 先裝一個閱讀 app。iPhone、iPad 和 Mac 可以用 [NetNewsWire](https://netnewswire.com/)，免費，也不用註冊。其他手機或電腦，任何支援 RSS 的 app 都可以。
+2. 回到這一頁，按「用閱讀 app 開啟」。
+3. 如果按了沒有反應，就按「複製 RSS 網址」，再到 app 裡新增訂閱、貼上網址。
+
+## 用手機掃描
+
+正在用電腦看的話，拿手機掃一下，就會在手機上打開這一頁。
+
+![trAIce 訂閱頁的 QR code]({{ "/assets/qr-zh.png" | relative_url }}){: .qr width="200" height="200"}
