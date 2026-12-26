@@ -1,0 +1,5 @@
+{% assign t = site.data.i18n[page.lang] %}<h1>{{ t.all }}</h1>
+{% assign items = site.interviews | where: "lang", page.lang | sort: "date" | reverse %}
+<ul class="list">{% for item in items %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a><span class="meta">{{ item.people | join: t.sep }}｜{{ item.date | date: "%Y-%m-%d" }}</span></li>{% endfor %}
+</ul>

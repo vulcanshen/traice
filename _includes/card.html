@@ -1,0 +1,12 @@
+<article class="card">
+  <h2><a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></h2>
+  <p class="meta">{{ include.item.people | join: include.t.sep }}<br>{{ include.item.show }}, {{ include.item.length }}</p>
+  <p>{{ include.item.about }}</p>
+  <details>
+    <summary>{{ include.t.points }}</summary>
+    <dl>{% for p in include.item.points %}
+      <div><dt>{{ p[0] }}</dt><dd>{{ p[1] }}</dd></div>{% endfor %}
+    </dl>
+    <p>{{ include.t.for }}{{ include.item.for }}</p>
+  </details>
+</article>

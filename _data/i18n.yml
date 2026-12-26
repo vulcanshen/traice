@@ -1,0 +1,36 @@
+zh:
+  code: zh-Hant
+  root: /
+  tagline: 人們用過 AI 之後，留下的思考軌跡
+  intro: 這裡沒有最新工具，也沒有哪個模型又贏了誰。只有一些人，用了很久、想了很久，然後說出來的話。挑一篇你也想過的問題，慢慢讀。
+  all: 全部文章
+  about: 關於
+  switch: English
+  detail: 閱讀全文
+  points: 先看重點
+  toc: 這一篇裡
+  watch: 看原片
+  for: 適合你，如果
+  sep: 、
+  ask: 換你想想
+  reply: 寫下你的想法
+  next: 接著讀
+  footer: AI 協助整理的摘要，不是官方內容，可能有錯。引用前請看原片。
+en:
+  code: en
+  root: /en/
+  tagline: The traces of thought people leave after living with AI
+  intro: You won't find the latest tools here, or which model just beat which. You'll find people who have used AI for a long time, thought about it for a long time, and then said something. Pick a question you've wondered about too, and take your time.
+  all: All articles
+  about: About
+  switch: 繁體中文
+  detail: Read more
+  points: Key points
+  toc: In this piece
+  watch: Watch the original
+  for: "This one is for you if "
+  sep: ", "
+  ask: Your turn
+  reply: Write down your thoughts
+  next: Read next
+  footer: Unofficial summaries, prepared with help from AI. They may contain mistakes, so check the original video before quoting.

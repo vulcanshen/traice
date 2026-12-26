@@ -1,0 +1,16 @@
+title: trAIce
+url: https://vulcanshen.github.io
+baseurl: /traice
+collections:
+  interviews:
+    output: true
+defaults:
+  - scope: { path: "" }
+    values: { lang: zh, layout: default }
+  - scope: { path: en }
+    values: { lang: en }
+  - scope: { path: _interviews/zh, type: interviews }
+    values: { lang: zh, layout: interview, permalink: "/interviews/:name/" }
+  - scope: { path: _interviews/en, type: interviews }
+    values: { lang: en, layout: interview, permalink: "/en/interviews/:name/" }
+exclude: [README.md, CLAUDE.md, vendor]

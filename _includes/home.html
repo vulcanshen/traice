@@ -1,0 +1,9 @@
+{% assign t = site.data.i18n[page.lang] %}<div class="hero">
+  <h1>{{ t.tagline }}</h1>
+  <p>{{ t.intro }}</p>
+</div>
+{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}
+<div class="grid">{% for item in items limit: 6 %}
+{% include card.html item=item t=t %}{% endfor %}
+</div>
+{% if items.size > 6 %}<p><a class="btn" href="{{ t.root | append: 'archive/' | relative_url }}">{{ t.all }}</a></p>{% endif %}
