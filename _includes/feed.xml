@@ -1,4 +1,4 @@
-{% assign t = site.data.i18n[page.lang] %}{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}<?xml version="1.0" encoding="UTF-8"?>
+{% assign t = site.data.i18n[page.lang] %}{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse | where_exp: "i", "i.rss != false" %}<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ t.code }}">
 <title>{{ site.title }}</title>
 <subtitle>{{ t.tagline | xml_escape }}</subtitle>
