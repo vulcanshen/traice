@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:46:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: To Mitchell Hashimoto, the most important thing about AI is that it lets him choose what to think about. He is just as plain about the cost. He isn't building skills in the things he hands off.
 points:
   Experience: He used to spend two hours on annoying work he didn't want to learn, and now he spends them on something else

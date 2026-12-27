@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:39:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: 檢查同事的程式時，有人會挑三個小毛病，表示自己真的讀過。在 Claude Code 團隊的對談裡，一位工程師聊到，小毛病交給 AI 之後，人要看什麼。
 points:
   經歷: 從前常看到檢查的人貼上三個小毛病，像在打暗號說「我讀過了」

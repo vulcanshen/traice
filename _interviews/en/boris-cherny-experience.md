@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:34:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny has worked on system redesigns that took years, where you thought everything through before you began. Building on AI models is very different, he says, and he often sees experienced engineers trying to make the model do a task exactly their way.
 points:
   Experience: He came from large systems that were planned up front, and then Claude Code began by taking things away

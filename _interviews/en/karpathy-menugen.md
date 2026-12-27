@@ -6,7 +6,6 @@ date: 2025-04-27
 added: 2026-12-27 12:48:00 +0800
 link: https://karpathy.bearblog.dev/vibe-coding-menugen/
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy made an app with code written entirely by AI, and said he didn't really know how it worked. Yet he was the one who caught a mistake in it, one that involved people's money.
 points:
   Experience: With almost no background in building for the web, he used AI to make an app people could sign up and pay for

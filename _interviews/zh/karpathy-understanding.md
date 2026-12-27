@@ -6,7 +6,6 @@ date: 2026-04-29
 added: 2026-12-27 12:59:00 +0800
 video: 96jN2OCOfLs
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy 讀到一句話，每隔一天就會想起來：思考可以外包，理解不行。他自己已經把很多事交給 AI，卻覺得自己正在變成瓶頸。
 points:
   經歷: 他越來越信任 AI 寫的程式，也已經忘了很多以前要記的細節

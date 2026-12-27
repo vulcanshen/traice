@@ -6,7 +6,6 @@ date: 2025-10-17
 added: 2026-12-27 12:53:00 +0800
 video: lXUZvyajciY
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy has long believed that if he can't build something, he doesn't understand it. About two months after saying so on a podcast, he was letting AI write more and more of his code.
 points:
   Experience: He spent just over a month on code, much of it written himself, that shows how to build a small ChatGPT

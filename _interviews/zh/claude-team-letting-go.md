@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:45:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: 以前 AI 每一步做了什麼都看得到，後來眼前主要是它決定說的話。Claude Code 團隊的三位工程師，聊到從盯著每一步到放手的過程。
 points:
   經歷: 改在聊天軟體裡跟 Claude 合作以後，它的思考過程不再直接顯示在眼前

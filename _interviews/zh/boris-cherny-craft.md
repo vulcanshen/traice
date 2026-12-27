@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:57:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny 曾經堅持自己修最後一成的程式碼。後來他不再親手寫了，以為會想念，結果沒有。他的同事裡，有人放不下。
 points:
   經歷: 他有一天發現，自己大約一個月沒打開寫程式的編輯器了

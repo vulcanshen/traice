@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 12:49:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: AI often takes shortcuts, and even makes excuses for them. Instead of correcting it over and over, Lauren Tan changes the place it works in, so the same mistake is hard to make again.
 points:
   Experience: The first versions of her product were about eight enormous files, and she had to break them up

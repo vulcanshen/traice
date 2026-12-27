@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:50:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: 一位工程師以前很享受把系統調快，另一位曾經花了大概一天做幾顆按鈕。在 Claude Code 團隊的對談裡，他們聊到這些事現在都交給 AI 了。
 points:
   經歷: 有人為了個人網站，大概花了一天，把舊款 Mac 的按鈕做到一模一樣

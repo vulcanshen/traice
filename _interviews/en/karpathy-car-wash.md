@@ -6,7 +6,6 @@ date: 2026-04-29
 added: 2026-12-27 12:37:00 +0800
 video: 96jN2OCOfLs
 from: andrej-karpathy-sequoia
-rss: false
 about: The same AI that can rework 100,000 lines of code will tell you to walk to the car wash. Andrej Karpathy has been trying to understand why it is so uneven.
 points:
   Experience: He uses a simple question about a car wash that the best models of the time got wrong

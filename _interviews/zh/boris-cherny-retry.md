@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:38:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: 有一套軟體，照 Boris Cherny 的估計，換語言重寫要花人一年以上。他說，同事好像每次有新模型都拿它來試，試到某一代，才開始行得通。
 points:
   經歷: 他印象中，同事每次有新模型就拿同一道難題來試，最後讓 AI 花十一天改寫完成

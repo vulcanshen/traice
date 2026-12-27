@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:55:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Katelyn Lesse lets AI keep track of the gift list and spends the time on personalized books for children. Her colleague Boris Cherny wonders whether it's good or bad to forget the things we no longer need to remember.
 points:
   Experience: Katelyn handed the ordering to AI and kept the personalized books, because they were fun to work on

@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:44:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny 請 AI 把一個 app 整個重寫，兩個多星期後它還在跑。他說，大家用 AI 時沒做好的事情裡，最重要的大概就是讓它能檢查自己的成果。
 points:
   經歷: 他交給 AI 一個重寫 app 的任務，對談時已經跑了兩個多星期

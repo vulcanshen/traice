@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:40:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Anyone used to be able to send changes to Mitchell Hashimoto's software project. Now that AI has made that too easy, he plans to require that someone vouch for you first.
 points:
   Experience: His project went from asking people whether they used AI to planning a rule that everyone needs someone to vouch for them

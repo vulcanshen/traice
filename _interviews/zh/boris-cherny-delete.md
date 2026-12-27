@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:51:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: 每次有新模型，Boris Cherny 的團隊都會試著把寫給 AI 的說明整份刪掉，再一行一行加回來，看哪些真的還有用。
 points:
   經歷: 推出 Opus 5 這個新模型時，他們刪掉了產品裡超過八成的事先說明

@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 13:00:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: Lauren Tan 花很多時間緊盯一個 AI，後來發現卡住事情的是自己。第一次讓 AI 趁夜裡自己把修改併進產品，她很害怕。
 points:
   經歷: 她從緊盯一個 AI，走到讓一群 AI 在她睡覺時改程式

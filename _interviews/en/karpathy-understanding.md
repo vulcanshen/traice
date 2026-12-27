@@ -6,7 +6,6 @@ date: 2026-04-29
 added: 2026-12-27 12:59:00 +0800
 video: 96jN2OCOfLs
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy came across a line he finds himself thinking about every other day, that you can outsource your thinking but not your understanding. He already hands a lot to AI, and he feels he is becoming the bottleneck.
 points:
   Experience: He has come to trust AI's code more and more, and has forgotten many details he once had to remember

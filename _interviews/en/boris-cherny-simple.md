@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:32:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Whenever Boris Cherny tries to build something elegant on top of an AI model, the simple, dumb version almost always works better. He and his colleague Katelyn Lesse also talk about what counts as beautiful.
 points:
   Experience: His team used a more sophisticated kind of search, and soon found that plain text search was enough

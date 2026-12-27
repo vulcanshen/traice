@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:35:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto tries to have an AI doing something whenever he works, but he has turned off its desktop notifications. He decides when to look.
 points:
   Experience: He has AI doing jobs for him while he works and while he drives, usually two at most, and not while he sleeps

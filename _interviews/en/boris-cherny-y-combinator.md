@@ -7,7 +7,6 @@ added: 2026-12-26 11:00:00 +0800
 length: 36 min
 video: qyPCVqFUyDo
 hub: true
-updated: 2026-12-27 15:00:00 +0800
 about: Boris Cherny used to work on large systems that were thought through in advance. Building AI products, he found another way of working. Here are the topics drawn from his conversation. Each one stands on its own.
 points:
   Experience: With each new model, his team deletes the instructions it wrote for the AI, then adds them back line by line

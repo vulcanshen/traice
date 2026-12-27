@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:47:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny 以為把工作自動化之後，自己會沒事做，可以去做味噌。結果他自動化得越多，工作就越多，他還在想為什麼。
 points:
   經歷: 他同時開著六個 AI，注意力碎成一片一片

@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:52:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto 的軟體專案，收到大量別人用 AI 隨手做出來的東西。他想用對方花的心力，來決定自己要花多少心力。
 points:
   經歷: 用 AI 寫的低品質修改越來越多，他一度想過乾脆都不收，後來沒先談過的，看到就關

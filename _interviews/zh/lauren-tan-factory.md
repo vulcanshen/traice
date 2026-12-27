@@ -6,7 +6,6 @@ date: 2026-12-11
 added: 2026-12-27 12:54:00 +0800
 video: 7_kbBlaCQ9k
 from: lauren-tan-matt-pocock
-rss: false
 about: 很多人想替自己蓋一座讓 AI 自動做事的「工廠」。Lauren Tan 勸還在做產品的人先別想這件事，也談到自己是很容易著迷的人。
 points:
   經歷: 她一迷上什麼就停不下來，看劇可以一天看十二個小時

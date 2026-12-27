@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:35:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto 工作時，盡量隨時都有一個 AI 在做事，但他把它的桌面通知都關掉了。什麼時候去看，由他決定。
 points:
   經歷: 他開車和工作的時候，都讓 AI 替他做事，通常最多兩個，睡覺時不跑
