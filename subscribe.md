@@ -22,3 +22,16 @@ RSS 是網站用來通知「有新文章」的一種方式。你需要一個閱�
 正在用電腦看的話，拿手機掃一下，就會在手機上打開這一頁。
 
 <p><picture><source srcset="{{ '/assets/qr-zh-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)"><img class="qr" src="{{ '/assets/qr-zh-light.png' | relative_url }}" alt="trAIce 訂閱頁的 QR code" width="240" height="240"></picture></p>
+
+## NetNewsWire 的 trAIce 主題
+{: #theme}
+
+如果你用 NetNewsWire，可以裝上 trAIce 主題，讓文章讀起來就像在這個網站上一樣。用裝了 NetNewsWire 的 iPhone 或 iPad 掃一下，就能安裝。
+
+<p><picture><source srcset="{{ '/assets/qr-theme-dark.png' | relative_url }}" media="(prefers-color-scheme: dark)"><img class="qr" src="{{ '/assets/qr-theme-light.png' | relative_url }}" alt="安裝 NetNewsWire 的 trAIce 主題的 QR code" width="240" height="240"></picture></p>
+
+正在用 iPhone 或 iPad 看的話，直接按這裡：
+
+<p class="actions"><a class="btn" href="netnewswire://theme/add?url={{ '/assets/traice-theme.zip' | absolute_url | url_encode }}">安裝主題</a></p>
+
+裝好之後，到 NetNewsWire 的 Settings → Articles → Theme，選「trAIce」。
