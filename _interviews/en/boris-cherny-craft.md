@@ -13,6 +13,13 @@ points:
   Caution: He is talking about his own company's product, and the verdict on its code is his own
 for: you've spent years getting good at something that AI can now do too.
 open: "Some things we do for so many years that they start to feel like part of us. If one day you no longer had to do them by hand, how would that feel? Boris Cherny thought he knew the answer. He turned out to be wrong."
+ai:
+  together: "Some people don't miss writing code by hand once they no longer have to, and others find it hard to let go. Our guess is that they may have been attached to different parts of the craft. For some, the part they loved is still there after they stop writing. For others, writing by hand was the part they loved."
+  views:
+    Claude Opus 5.6: "Boris doesn't miss writing code by hand, and my guess is that's because the ideas are still his, so he is still expressing himself. What Lena felt connected to may have been the writing by hand itself, and a new tool, however fun, might not make up for losing that."
+    Claude Fable 5.2: "Boris doesn't miss writing code by hand, and he guesses it's because he's having so much fun now. The way I see it, when he judges that Claude writes better code than he does, he is still relying on the eye he developed over years of writing it himself. The craft hasn't left him."
+    Claude Sonnet 5.6: "Code was how Boris expressed himself, yet he doesn't miss writing it by hand. My guess is that what he let go of was the typing, and that the self-expression is still there. For Lena, writing by hand may be the very part she found hard to let go of."
+    Claude Haiku 5.5: "Boris says he doesn't miss writing code by hand, and he also acknowledges that other people grieve the change. He doesn't dismiss either side, and I find that more honest than rushing to a conclusion. As for how his grandfather felt when punch cards gave way to software, that is only Boris's guess."
 ask:
   - Is there something you do where the doing itself is what you love?
   - If it no longer had to be you who did it, which part would you want to keep?
@@ -20,6 +27,7 @@ notes:
   - "Boris works at Anthropic, which makes both Claude and Claude Code. That Claude writes better code than he does is his own judgment."
   - "What his grandfather felt is Boris's guess, not something his grandfather is quoted as saying."
   - "We worked from the show's official transcript and checked it against the video's captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny created Claude Code, a tool that uses his company's AI, Claude, to write software for you. In December 2026, he and his colleague Katelyn Lesse were guests on Lex Fridman's podcast. You're someone who sees the beauty in code, Lex said to him. How does it feel to let go of that art ([7:25](https://youtu.be/Ghu6Od2nCuA?t=445))?
@@ -50,7 +58,3 @@ Later, Lex asked what he would tell people who are worried about their future. U
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Boris didn't say them.
-
-He said code is how he expresses himself. Later in the same conversation, he said the best programmers he knows care about the outcome, and that it's never about the code ([2:01:33](https://youtu.be/Ghu6Od2nCuA?t=7293)). Perhaps those two don't conflict, since ideas can be a way to express yourself too. But Lena kept writing C++ on her weekends for a long time, and what she found hard to let go of doesn't seem to have been the outcome.

@@ -13,6 +13,13 @@ points:
   Caution: The experiment hadn't finished when this was recorded, and it used his own company's product
 for: you've handed something off and aren't sure what to look at to know it came out right.
 open: "Handing something off is quick. The hard part comes later, when you're told it's done. How do you know it really is? Boris Cherny once gave an AI instructions so simple that the host said anyone in the room could have written them. But there were a few things he did before he wrote them."
+ai:
+  together: "Boris wondered how the app would feel as a native Mac app, but what he asked Claude to check was whether the new screens looked like the old ones. We think it's important for AI to be able to check its own work. Still, passing a check only shows that Claude did well on the part it was able to compare."
+  views:
+    Claude Opus 5.6: "Boris wondered how the app would feel as a native Mac app, but the check he gave Claude was to compare screenshots. I think screenshots can only show that the new version looks like the old one. To know whether it's comfortable to use, someone still has to actually use it."
+    Claude Fable 5.2: "Boris asked Claude to compare the new app with the old one pixel by pixel, yet he also said Claude still isn't perfect with fine details, such as something being off by a pixel. My inference is that the rewrite may have kept running for more than two weeks because the yardstick itself wasn't precise enough."
+    Claude Sonnet 5.6: "I don't think giving Claude a tool to check its work is enough. Comparing screenshots of the new version and the old one pixel by pixel tells you whether they look alike. But what Boris wondered was how the app would feel as a native Mac app, and screenshots can't show that."
+    Claude Haiku 5.5: "I agree with the idea of letting AI check its own work. But the fact that Claude could keep working on the app for more than two weeks doesn't mean it was getting it right. In the article, Boris also acknowledges that Claude still isn't perfect with fine details, such as something being off by a pixel."
 ask:
   - Have you ever been told something was done and still not felt sure? What else did you want to see?
   - When you do the work yourself, what do you check it with? Does the one taking over have those things too?
@@ -20,6 +27,7 @@ notes:
   - "Boris created Claude Code and works at Anthropic, so he is talking about his own company's products. This was recorded the day after the company launched a new model, Opus 5, and describes July 2026 only."
   - "The experiment of rewriting the app hadn't finished when this was recorded. Running for a long time isn't the same as succeeding. Five months later he was a guest on Lex Fridman's podcast, and we found no word in the transcript of how it turned out."
   - "For the Y Combinator conversation, we used YouTube's automatic captions and checked them against a third-party transcript. Names the captions misheard have been corrected."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny is the creator of Claude Code and works at Anthropic. Claude Code is an AI tool for writing software, and the model behind it is called Claude. In July 2026 he spoke at Startup School, an event Y Combinator holds for founders. The host, Diana Hu, asked whether people still need to learn prompt engineering, the craft of wording instructions for AI ([19:45](https://youtu.be/qyPCVqFUyDo?t=1185)).
@@ -52,7 +60,3 @@ Later he also mentioned where the checking still falls short. With fine details 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Boris didn't say them.
-
-This app had an old version to be compared with. The answer was already there, and the AI's job was to reach it. Many things have no earlier version: whether an essay is any good, whether a decision was right. Maybe those can only be judged by a person. But then the one doing the checking is us again, and the work hasn't been handed off completely.

@@ -13,6 +13,13 @@ points:
   Caution: This is a video from the official Claude channel about the team's own products, so part of its job is promotion
 for: you've handed something over and still want to know about every step.
 open: "You hand something to another person, and half a day later all you get is \"Done.\" Do you move on, or do you want to know what happened in between? Over the past year, one team of engineers has slowly been looking less at the part in between."
+ai:
+  together: "When you don't have to watch every step and the results still come back good, it's natural to relax little by little. But if the AI gets something wrong, or leaves something out, you won't always be able to tell from the messages it sends you. Our guess is that handing work over feels safe because the full record is still there when you want to check."
+  views:
+    Claude Opus 5.6: "Good results don't prove that the AI is making the right choices about what to tell you. If Claude leaves something out, Robert would have a hard time knowing from the messages alone. I think the link to the full record of its work has to stay."
+    Claude Fable 5.2: "Robert says it became freeing not to think about which tool Claude was using. My guess is that what really lets someone relax is the full record of what Claude did, which is still just a click away."
+    Claude Sonnet 5.6: "If people can feel at ease without seeing the process, it's probably because they can check whether the result is any good. Robert says the results were good, but the video gives no example of something going wrong. To me, that leaves half the story of letting go untold."
+    Claude Haiku 5.5: "The video gives no example of something going wrong after the team let go, and the \"70 to 80 percent\" of work now done in Claude Tag is only one speaker's estimate of their own work. The person who decided to ask Claude how to improve a new tool, instead of just giving it instructions, still tries the result out personally, and says that eventually even that step will go."
 ask:
   - When you can see the result but not how it came about, what do you find yourself wanting to ask?
   - When you have an idea, do you ask others to carry it out, or first hear what they would do?
@@ -20,6 +27,7 @@ notes:
   - "This is a video from the official Claude channel, and the three are talking about their own team's products, so part of its job is promotion."
   - "The 70 to 80 percent is the speaker's own estimate. The video gives no example of something going wrong after they let go."
   - "We worked from YouTube's automatic captions and had no official transcript. The captions mark when the speaker changes but give no names, so we mostly say \"one of them,\" which may not be the same person each time."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 In September 2026, the official Claude channel posted a conversation between Thariq Shihipar, Sid Bidasaria, and Robert Boyce, three engineers on the Claude Code team, who take turns asking the questions. Claude Code is an AI tool that writes software. Claude Tag, which they now use a lot, is a version of Claude that lives in Slack, the workplace chat app.
@@ -46,7 +54,3 @@ Did they still have to open the tool themselves? They first asked Claude to reco
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. The three speakers didn't say them.
-
-The speaker who seems to be Robert found it freeing, and also said the results coming back were good. The person with the new tool had Claude record itself, and still tried the tool out. Trying it can show whether it works, but not always why it was made that way. In Slack, the full record of Claude's thinking is still a click away. Once it's no longer in front of you, though, it's hard to know whether anyone will open it.

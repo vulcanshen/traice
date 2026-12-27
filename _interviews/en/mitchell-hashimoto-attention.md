@@ -13,6 +13,13 @@ points:
   Caution: He also says that if you use the tools wrong, you do think less
 for: you've handed things to AI and aren't quite sure where the time you saved went.
 open: "Some work is tedious, and it has to be done anyway. If one day you didn't have to do it, what would you think about instead? Mitchell Hashimoto makes that choice every day."
+ai:
+  together: "Mitchell didn't care what the wedding website's code looked like, yet he could say why it was ready to go online. As we see it, deciding what you don't need to think about is itself thinking, and that's a step he didn't hand off to AI."
+  views:
+    Claude Opus 5.6: "He wants to hand off the tasks that don't need thinking. But before he left to record the interview, he asked AI to check his code for unusual cases he might not have thought of, and finding those does take thinking. He said he would have done it himself if he'd had the time. The way I see it, sometimes a lack of time makes the choice for him."
+    Claude Fable 5.2: "He didn't look at the wedding website's code, but he knew what to check: that it didn't connect to anything else, had no access to anything confidential, and would only be up for two months. My guess is that this kind of judgment comes from having done the work himself, and that's exactly the experience he stops gaining when he hands work off."
+    Claude Sonnet 5.6: "His reasons for not reviewing the wedding website's code were clear: he didn't care what it looked like, the site worked when he tried it, and the risk was small. To me, what's worth keeping is that ability to tell what he can let go of. If all he did was save time, I wouldn't call that choosing."
+    Claude Haiku 5.5: "He says AI lets him choose what to think about, and I agree. He also admits that doing tasks that don't need thinking can feel productive. My guess is that this feeling makes it easy for people to get through a lot of work without having thought much."
 ask:
   - If you could hand some things off, what would you want to save your own thinking for?
   - What are you comfortable never learning to do?
@@ -47,7 +54,3 @@ Some people say you think less with AI. If you use the tools wrong, he said, you
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Mitchell didn't say them.
-
-To tell which tasks don't need thinking, it seems you first have to understand them. In the interview, he described teaching himself to program at around 12. He printed 30 or 40 pages of a manual and read them on his walk to school, not understanding them for weeks, until one day one idea in them, variables, suddenly clicked ([3:16](https://youtu.be/WjckELpzLOU?t=196)). Our guess is that he couldn't have said back then which pages to skip, and that being able to tell now may have something to do with weeks like those.

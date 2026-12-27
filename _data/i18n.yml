@@ -19,6 +19,8 @@ zh:
   source: 看原始來源
   for: 適合你，如果
   sep: 、
+  ai_intro: 接下來換 AI 說。四個 Claude 模型讀完這一篇，各自寫下看法，再一起整理出這段共識。這些不是當事人說的。
+  ai_views: 四個模型各自的看法
   ask: 換你想想
   notes: 備註
   ask_intro: 這些是訪談裡聊到的問題。講者說了自己的想法，你呢？
@@ -52,6 +54,8 @@ en:
   source: Go to the original
   for: "This one is for you if "
   sep: ", "
+  ai_intro: Now the AI gets a word. Four Claude models read this piece, each wrote down a view, and then they worked out this shared one together. None of it comes from the people in the piece.
+  ai_views: What each model said
   ask: Your turn
   notes: Notes
   ask_intro: These questions come up in the interview. You have read what the speaker thinks. What about you?

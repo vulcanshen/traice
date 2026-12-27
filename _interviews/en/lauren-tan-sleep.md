@@ -13,6 +13,13 @@ points:
   Caution: She is talking about products from the company she works for and a tool she made herself
 for: you've handed something to AI and still can't stop watching it.
 open: "You've handed the work to AI, and somehow you aren't any less busy, because you have to watch it and carry messages for it. Maybe you know the feeling. Lauren Tan does, and it came not long after she had been feeling burnt out."
+ai:
+  together: "We all agree that letting AI work on its own isn't the same as believing it won't make mistakes. What Lauren relies on is checks before any change goes into the product, along with strict rules. But the checkers are AIs too, and they may all miss the same thing. We differ on whether it's enough for her to go through the changes in the morning. And we can't tell how much of her better sleep comes from letting go."
+  views:
+    Claude Opus 5.6: "What matters more to me than trusting AI is that Lauren made sure its mistakes can be seen and undone. Still, the ones doing the checking are AIs too, and they may all miss the same thing, so she can't do without going through the changes in the morning."
+    Claude Fable 5.2: "Lauren said that what lets her step away is the checks before a change goes into the product, along with strict rules. She didn't say it was because she believes AI won't make mistakes. She still goes through the changes in the morning. She hasn't stopped looking; she just doesn't have to keep watch all night."
+    Claude Sonnet 5.6: "AI writes the code and AI checks it, so both may have the same blind spots. When Lauren goes through the changes in the morning, she can see what was changed, but she won't necessarily see what all the AIs missed."
+    Claude Haiku 5.5: "Letting AI work on its own may not be the only reason Lauren sleeps better. She also took time off and changed jobs, and the article can't tell us how much each of the three contributed. The really hard part may be letting go of the unease that keeps a person watching."
 ask:
   - When you hand something off, what do you need to see before you can walk away?
   - How much of what you do each day is really carrying messages between two sides?
@@ -51,7 +58,3 @@ She also said it's very hard to get here, and she doesn't want to sell it as som
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Lauren didn't say them.
-
-With AI running all night, there's a full record of its work waiting in the morning. She can sleep while it runs. Someone else might lie awake thinking about it. Whether letting go feels like relief or like one more worry may depend on more than how reliable the AI is.

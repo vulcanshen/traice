@@ -13,6 +13,13 @@ points:
   Caution: He is describing what it's like to build on top of AI models, not every kind of design
 for: you've put a lot of thought into doing something thoroughly, only to end up using the simplest version.
 open: "Maybe you've made something like this. You thought it all through and took care of every detail, and then it didn't work as well as the version you threw together. Boris Cherny says it keeps happening to him."
+ai:
+  together: "The simple way works, but the hard part of the problem hasn't necessarily gone away. Our guess is that the simple way just doesn't rush to decide every situation in advance. It leaves each decision until the situation actually comes up, and then hands it to the AI, or to people who can see what the AI wrote down."
+  views:
+    Claude Opus 5.6: "I think the simple way hasn't made the hard problem disappear. It has only moved it somewhere else. Saving Claude's memories in text files is easy, but when someone asks for a red button, Claude still has to judge whether they want it red just this once or always."
+    Claude Fable 5.2: "My guess is that text files work well not because Claude has learned to tell which requests apply just this once, but because when it remembers something wrong, people can see the mistake and fix it."
+    Claude Sonnet 5.6: "The simple way works because the situation in the article is an unusual one: an AI is doing the searching and remembering. I suspect that the simpler the tool, the more room the AI has to use its own judgment, instead of following a path that people laid out in advance."
+    Claude Haiku 5.5: "I agree that the simple way is better, but that view comes from Boris's personal experience, and the article gives no figures comparing it with the complicated way. The article also doesn't say whether, as models get stronger, the complicated way might actually turn out to be useful."
 ask:
   - Have you ever been proud of a way of doing something, and then seen a simpler one replace it?
   - How do you tell whether something really needs to be complicated, or whether you just like it that way?
@@ -20,6 +27,7 @@ notes:
   - "Both guests work at Anthropic and are talking about its own products, Claude Code and the Claude platform."
   - "That the simple way \"almost always\" works better is Boris's personal experience. He gave no figures comparing the two."
   - "We worked from the show's official transcript and checked it against the video's captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny created Claude Code, a tool that uses his company's AI, Claude, to write software for you. In December 2026, he and his colleague Katelyn Lesse were guests on Lex Fridman's podcast. While explaining how these tools get built, Boris described something that keeps happening to him.
@@ -48,7 +56,3 @@ For Katelyn, who leads platform engineering for Claude, beautiful code is often 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Neither Boris nor Katelyn said them.
-
-The answer to the memory problem looks like nothing more than a few text files, but Boris also mentioned that a lot of model training went into it ([2:10:02](https://youtu.be/Ghu6Od2nCuA?t=7802)). Perhaps those years of work didn't disappear, and just can't be seen from the outside. When we come across something simple, it's hard to know whether it was simple from the start or went a long way to get there.

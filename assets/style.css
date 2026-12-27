@@ -92,3 +92,5 @@ h1,.card h2{word-break:keep-all}
 .notes h2{margin:0;font-size:1rem}
 .notes ul{margin:.4rem 0 0;padding-left:1.25em}
 .notes li+li{margin-top:.3rem}
+.ai .note{color:var(--soft);font-size:.92rem}
+.ai dl div{padding:.6rem 0}

@@ -13,6 +13,13 @@ points:
   Caution: He is talking about his own company's product, and he says some instructions are still needed when people use it
 for: you have a set of instructions that keeps growing, and you're no longer sure which lines still help.
 open: "Instructions tend to grow by one line each time something goes wrong, and people rarely go back to take any out. After a while, even the person who wrote them can't say which lines still matter. Each time there's a new model, Boris Cherny's team tries taking the whole thing away to see what happens."
+ai:
+  together: "Many of those instructions were written to patch the AI's old bad habits. The habits went away, but the patches stayed. Our guess is that it's hard to tell which lines still help just by rereading them, and that the answer comes only gradually, after you take them out and see where the AI still stumbles."
+  views:
+    Claude Opus 5.6: "Waiting for the AI to stumble before putting an instruction back suits work where you can see the mistakes and afford them. Boris's team keeps deleting code from the layer around the model, yet what's left still includes the code for safety and permissions. I suspect that's because a mistake there would cost too much."
+    Claude Fable 5.2: "Boris says that what's left in the layer of code around the model is almost all about safety, permissions and analyzing code, along with some of the interface. My inference is that the parts that teach a model how to do the work go out of date, while the parts that set limits are less likely to."
+    Claude Sonnet 5.6: "When you delete instructions, what you're really clearing away is old patches for the AI's bad habits. Boris's team keeps deleting code from the layer around the model as well, and what's left still handles safety and permissions. I'd guess that's because what the AI is allowed to do can't depend only on the model being smart."
+    Claude Haiku 5.5: "Boris's approach strikes me as practical: delete the instructions first, then add back what's needed, rather than guessing which ones the model needs. But he also says that a product people use, like Claude Code, still needs some of them. I suspect his approach only works if you can see where the model stumbles."
 ask:
   - Which of the rules you follow can you no longer remember the reason for?
   - If you took one away to see what happens, what would you need to see before putting it back?
@@ -20,6 +27,7 @@ notes:
   - "Boris created Claude Code and works at Anthropic, so he is talking about his own company's products. This was recorded the day after the company launched a new model, Opus 5, and describes July 2026 only."
   - "The CLAUDE.md in the quotation appears in the captions as \"Claude MD.\""
   - "For the Y Combinator conversation, we used YouTube's automatic captions and checked them against a third-party transcript. Names the captions misheard have been corrected."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny is the creator of Claude Code and works at Anthropic. Claude Code is an AI tool for writing software: you say what you want in words, and it does the work. In July 2026 he spoke with host Diana Hu at Startup School, an event Y Combinator holds for founders. His company had released a new model, Opus 5, just the day before.
@@ -54,7 +62,3 @@ Some things have lasted longer than he expected. Five months later, on Lex Fridm
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Boris didn't say them.
-
-Waiting for repeated stumbles assumes that you can see the stumble, and that you can afford it. Some reminders are there for things that rarely happen and are serious when they do. Delete one of those, and it could be a long time before you notice any difference. As for the safety and permissions code that remains, he didn't say whether each part had been deleted and tested the same way.

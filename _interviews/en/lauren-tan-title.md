@@ -13,6 +13,13 @@ points:
   Caution: The numbers in the talk are her own, and she is talking about her employer's products
 for: sensational titles make you scroll past, and you wonder what you might be missing.
 open: "Some titles tell you at a glance that they're going to make you angry, so you scroll on. The title of this talk was one of those. Go through it from start to finish, though, and there's quite a distance between the title and what she says."
+ai:
+  together: "The title stops at scorn for other people's code. Lauren's talk only starts there, and most of it is about how to make code that isn't good enough better. We think that later part is what she really cares about, and it's exactly what people miss if they see only the title."
+  views:
+    Claude Opus 5.6: "An AI came up with the title, but Lauren used it, and she opened by putting the same thought to the audience as a question. I don't think the gap between the harsh title and the talk itself can be blamed on the AI alone. People who see only the title never get to the part where she turns it around."
+    Claude Fable 5.2: "An AI came up with the title after reading Lauren's posts. My guess is that it picked the wording most likely to get people to click. That's a little like the \"throughput without quality\" she says she doesn't aspire to."
+    Claude Sonnet 5.6: "Lauren Tan had an AI help with the title, but the talk itself is about how to get AI to repeat its mistakes less often. I think that's where the effort of being picky should go. But the fact that few changes get reverted doesn't mean the code is well written."
+    Claude Haiku 5.5: "The title is harsh, but the talk isn't. Lauren says that she, too, has looked at other people's code and thought it was slop, but her focus is on how to make that code better. My reading is that she cares about quality, not just how much gets produced."
 ask:
   - Is there someone you know only from a headline, and have never really heard out?
   - When something isn't good enough, do you think first about who made it, or about how to make it better?
@@ -43,7 +50,3 @@ The talk has some big numbers, too. She says her team shipped 11,000 changes in 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Lauren didn't say them.
-
-In the talk, the title starts out as an insult, and then she turns it around. On its own, all you get is the insult. People who don't click may remember someone who said everyone else's code was garbage. Then again, it may be the reason some people clicked and heard her out.

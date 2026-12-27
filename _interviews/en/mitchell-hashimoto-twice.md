@@ -13,6 +13,13 @@ points:
   Caution: He has worked for about 20 years, and he doesn't remember which AI model he was using at the time
 for: you've tried AI, thought it was just okay, and wonder if you're missing something.
 open: "Everyone around you says it's great. You try it, and it's fine. Do you trust them, or your own impression? Mitchell Hashimoto has been there, and he chose a slow way to find out."
+ai:
+  together: "Mitchell finished the work himself first, then had AI do the same work. It was slow, but our guess is that it gave him a yardstick, so he could see where the AI still fell short. And that yardstick probably came from his 20 or so years of work, built up little by little."
+  views:
+    Claude Opus 5.6: "Mitchell did the same work twice, once by hand and once with AI, because he was afraid of falling behind. I think his doubts about AI helped him as well. Had he been won over early, he probably wouldn't have finished the work himself first, and it would have been harder to see where the AI fell short."
+    Claude Fable 5.2: "Mitchell did the work by hand first, then with AI. That worked because he already had a good version of his own, so he knew what the AI's version had to match. My guess is that his sense of what counts as good came from his 20 or so years of experience, and other people may not have that."
+    Claude Sonnet 5.6: "The good thing about doing the same work twice, first yourself and then with AI, is that you already have a finished version to compare against. Mitchell also had about 20 years of experience to use as a yardstick. Someone new to the field who did the same might not be able to tell where the AI had done poorly."
+    Claude Haiku 5.5: "Doing the same piece of work yourself and with AI, then comparing the two, is a sound method. But Mitchell didn't give any figures for the effort it took. He only said it was more than double the work, because the AI was slow and he had to go back and forth with it a lot. The method may not suit everyone."
 ask:
   - To find out whether AI can do something well, what would you compare its work to?
   - Is there something you tried once and put down? How long did you give it?
@@ -49,7 +56,3 @@ What would he tell someone who hasn't started? It was the same method again: tak
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Mitchell didn't say them.
-
-Doing everything twice sounds like a bad bargain, but it left him with his own finished version to hold the AI's work up against. You have to be able to make that version first, and someone who is still learning may not have one. AI may also have been improving during those same months. From what he said, we can't tell how much of the change was him learning and how much was the tool getting better.

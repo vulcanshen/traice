@@ -13,12 +13,20 @@ points:
   Caution: He is talking about his own company's product, and he says this way of giving instructions wouldn't have worked six months earlier
 for: you've done something for years, and that experience doesn't seem to help when you work with AI.
 open: "Have you ever spelled out every step for an AI and still gotten the wrong thing back? Adding more detail doesn't always seem to help. Boris Cherny says this is a common mistake among experienced engineers, and that it comes from something they used to have to do."
+ai:
+  together: "Boris says experienced engineers spell out every step because building systems used to require that much detail. He also says that stepping back and letting the AI do the job wouldn't have worked six months before the conversation. Our inference is that whether a way of working makes sense depends on the situation it was meant for."
+  views:
+    Claude Opus 5.6: "Boris says that describing the task and then letting the AI work wouldn't have been possible six months before the conversation. By that reasoning, what he recommends now may go out of date too. I think what's more likely to last is \"try something, see the result, and go from there.\""
+    Claude Fable 5.2: "Boris himself says that stepping back and letting the model do the job wouldn't have worked six months before the conversation. My inference is that this advice may also go out of date, and that the part that would last is the approach he describes: try something, see the result, and adjust."
+    Claude Sonnet 5.6: "Detailed steps often carry the solution to an old problem inside them. When you hand over a task and have to say what counts as finished, you're forced to sort out first which parts are results you really want and which are just your usual way of getting there."
+    Claude Haiku 5.5: "I agree with Boris about starting with the goal and spelling out fewer steps. But the article talks about letting go of old habits and doesn't say which parts of people's past experience are still worth keeping. This is my own view, not something he said."
 ask:
   - What problem were your current habits meant to solve? Is that problem still there?
   - When you hand something to a person or an AI, where do you want it done your way, and where is a good result enough?
 notes:
   - "Boris created Claude Code and works at Anthropic, so he is talking about his own company's products. This was recorded the day after the company launched a new model, Opus 5, and describes July 2026 only."
   - "For the Y Combinator conversation, we used YouTube's automatic captions and checked them against a third-party transcript. Names the captions misheard have been corrected."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny is the creator of Claude Code and works at Anthropic. Claude Code is an AI tool for writing software: you say what you want in words, and it does the work. In July 2026 he spoke with host Diana Hu at Startup School, an event Y Combinator holds for founders. Building on AI models, he told her, is very different from all the engineering he has ever done ([8:27](https://youtu.be/qyPCVqFUyDo?t=507)).
@@ -49,7 +57,3 @@ The people who are best at using Claude, as he sees it, go by what actually happ
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Boris didn't say them.
-
-He says to forget the theory, yet some of what he keeps looks familiar. Building systems used to mean writing a big suite of tests. And in this same conversation, he said that giving the AI a way to check its work is probably the single most important thing people don't get right ([20:29](https://youtu.be/qyPCVqFUyDo?t=1229)). Maybe what he's letting go of is how to do a job, and what he's keeping is how to tell when it's done well. But many people learn the second only by doing the first, many times over, and the two may not come apart so easily.

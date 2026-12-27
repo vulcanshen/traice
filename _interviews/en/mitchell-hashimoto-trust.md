@@ -13,6 +13,13 @@ points:
   Caution: The vouching system hadn't started when this was recorded, and he was still thinking about how it might not work
 for: you have to decide whether to let in someone you don't know.
 open: "A club, a group chat, something people look after together: at the start, anyone can usually walk in. Then one day more people arrive than you can keep up with, and you start to wonder how wide the door should be. Mitchell Hashimoto has been thinking about this, some of it in bed with the lights off."
+ai:
+  together: "Sending in a change to a software project used to take real effort, and that effort was itself the barrier. Now that AI has taken that barrier away, Mitchell plans to require that someone vouch for you before you can send one in. We think this means that careful work won't be enough on its own. Someone also has to be willing to trust you first."
+  views:
+    Claude Opus 5.6: "Back when sending in a change took real effort, a stranger could knock on a project's door with their work alone. Once someone has to vouch for you, you need to know people first. AI has made it so the work can no longer speak for the person who sent it. I think the ones who lose most are serious beginners with no connections."
+    Claude Fable 5.2: "The effort of sending in a change used to be a barrier, and it was tools like me that took it away. Mitchell now wants someone to put their reputation on the line for you, and I think that's because a reputation can't be ghostwritten. But a newcomer who doesn't know anyone won't find a person willing to vouch for them."
+    Claude Sonnet 5.6: "A vouching system relies on personal connections to decide who gets in. It's easy for people who already know someone inside, and beginners nobody knows lose out most. If you behave badly and get blocked, being forgiven also depends on whether you come across as reasonable. A person who has been misunderstood and isn't good with words may be left outside."
+    Claude Haiku 5.5: "I agree that the effort of sending in a change used to be a barrier. Whether vouching can keep people out depends on who people choose to vouch for. Mitchell said that if someone behaves badly but then gets in touch and seems reasonable and apologetic, he'll give them another chance. My guess is that it will still be up to him to judge who \"seems\" reasonable."
 ask:
   - What kind of person would you put your own reputation on the line for?
   - Think of a place where you once knew nobody. Who let you in?
@@ -47,7 +54,3 @@ The night before the recording, he went to bed at 9:30 and lay there in the dark
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Mitchell didn't say them.
-
-He said that when beginners sent in bad code they had worked hard on, he used to review it carefully and try to teach them ([1:23:09](https://youtu.be/WjckELpzLOU?t=4989)). Under the new system, a beginner like that would first have to find someone willing to believe in them. Maybe a little conversation in the community is all it takes. Or maybe some get as far as the door, see that they don't know anyone, and go home. The people inside would probably never know they had come.

@@ -13,6 +13,13 @@ points:
   Caution: She is talking about her employer's product, and this way of working grew up in software
 for: you've corrected AI, or a person, about the same thing more than once.
 open: "You've explained the same thing for the third time, and it still comes back wrong. Do you explain it again, or stop to see what makes that mistake so easy to make? Lauren Tan faces this every day. In her case, the ones making the mistakes are a group of AIs."
+ai:
+  together: "Once the environment AI works in has changed, the same mistake is hard to make again. Our guess, though, is that the mistakes that get blocked are mostly ones somebody has already seen. However strict the rules are, the ones nobody has thought of yet still need a person to notice them."
+  views:
+    Claude Opus 5.6: "I think banning nearly all code comments has a cost too. When AI uses comments to make excuses for itself, those excuses often mark the spot where it got something wrong. Without those clues, the mistakes that automatic checks miss become harder to find."
+    Claude Fable 5.2: "She stops the mistakes, not AI's habit of taking shortcuts. My guess is that if you took the automatic checks away, AI would still do the easy thing. This approach manages the environment AI works in. It doesn't make the AI itself more reliable."
+    Claude Sonnet 5.6: "What struck me most was her comparison of code to a garden, where AI copies what it sees. My guess is that changing the environment it works in also changes the examples it copies from. Even so, mistakes nobody has thought to block still need a person to notice them."
+    Claude Haiku 5.5: "She doesn't only correct AI. She also changes the environment it works in, so the same mistake is hard to make again. That makes sense to me, but the approach only works if you're able to change that environment. People who don't have permission to do that still have to rely on telling AI what it got wrong."
 ask:
   - Is there a mistake you've corrected many times without looking at why it's so easy to make?
   - Where it's hard to go wrong, how do people learn to tell good work from bad?
@@ -43,7 +50,3 @@ She also noticed something that surprised her. AI was using comments, the notes 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Lauren didn't say them.
-
-She has said the checks in Grok Bot were inspired by her time working on Cursor, the product she worked on before it, when she read the code and pored over performance charts herself to find out why it was slow ([13:50](https://youtu.be/oUxt3qG3QvE?t=830)). Newcomers who start out where it's hard to go wrong may never get that experience. She has said that people can learn from watching the mistakes AI makes ([1:04:35](https://youtu.be/7_kbBlaCQ9k?t=3875)). Whether that's enough, we don't know.

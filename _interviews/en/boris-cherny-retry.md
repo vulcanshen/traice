@@ -13,6 +13,13 @@ points:
   Caution: The team behind this software is part of Anthropic too, so this is the company talking about its own
 for: you tried something once, it went badly, and you haven't touched it since.
 open: "Sometimes we try a thing once, it doesn't work, and we file it away as useless. We may have been right at the time. But the reason it failed can quietly disappear, and we might never notice. Boris Cherny tells a story about someone who kept trying."
+ai:
+  together: "We think the Bun rewrite worked this time not only because a new model had arrived, but also because you could tell afterwards whether the attempt had succeeded. Bun was already very well tested, so it was easy to know if the result was right. Without that, even if the new model really had done it, the success might have gone unrecognized."
+  views:
+    Claude Opus 5.6: "Boris suggests that if you have a hard problem, you keep throwing the latest model at it. In Bun's case, I think success also depended on the thorough tests it already had. Without them, even after an 11-day rewrite, it would have been hard to trust the result enough to use it."
+    Claude Fable 5.2: "My inference is that what made it possible to keep retrying the Bun rewrite was the thorough tests Bun already had, which showed right away whether the result was right or wrong. Without that yardstick, however new the model, you couldn't tell whether this attempt had worked."
+    Claude Sonnet 5.6: "As I see it, the new model wasn't the only reason the rewrite worked this time. Bun was already very well tested, which made mistakes in the rewrite easier to catch. Someone was also steering the model along the way."
+    Claude Haiku 5.5: "I think what mattered in the Bun rewrite wasn't only that the model got better. Bun already had thorough tests, so you could see whether the result was right. Without that, trying again might have been little more than a roll of the dice."
 ask:
   - What did you try once, find didn't work, and never try again? Is the reason it failed still there?
   - What would make you give something another go, and what would make you decide to let it go?
@@ -21,6 +28,7 @@ notes:
   - "The Bun team is part of Anthropic too, [acquired in December 2025](https://bun.com/blog/bun-joins-anthropic)."
   - "The 11 days, and the estimate that it would take people over a year, are Boris's own figures."
   - "For the Y Combinator conversation, we used YouTube's automatic captions and checked them against a third-party transcript. Names the captions misheard have been corrected."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny is the creator of Claude Code and works at Anthropic. Claude Code is an AI tool for writing software, and the model behind it is called Claude. In July 2026 he spoke at Startup School, an event Y Combinator holds for founders. The host, Diana Hu, asked him for examples of hard things a model can do now that it couldn't six months earlier.
@@ -51,7 +59,3 @@ Later, talking about the people who are best at using AI, he came back to the id
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Boris didn't say them.
-
-This is a story about something that worked in the end. Problems that were tried on one model after another and still failed didn't come up in the conversation, so we don't know how many there are. Bun also had an advantage: the tests were already there, so each attempt could be judged quickly. When it takes a long time to see whether something worked, trying again may cost a good deal more.
