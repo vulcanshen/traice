@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign t = site.data.i18n[page.lang] %}{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}<div class="read">
+{% assign t = site.data.i18n[page.lang] %}{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}{% assign from = page.from | default: page.slug %}{% assign topics = items | where: "from", from %}<div class="read">
 <aside class="toc" hidden><nav aria-label="{{ t.toc }}"><p>{{ t.toc }}</p><ul></ul></nav></aside>
 <article>
   <h1>{{ page.title }}</h1>
@@ -12,14 +12,23 @@ layout: default
 </article>
 </div>
 <div class="column">
+  {% if page.hub %}<ul class="list">{% for item in topics %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a><span class="meta">{{ item.about }}</span></li>{% endfor %}
+  </ul>{% endif %}
   <section class="ask">
     <h2>{{ t.ask }}</h2>
-    {% if page.ask.first %}<p>{{ t.ask_intro }}</p>
+    {% if page.hub %}{% elsif page.ask.first %}<p>{{ t.ask_intro }}</p>
     <ol>{% for q in page.ask %}
       <li>{{ q }}</li>{% endfor %}
     </ol>{% else %}<p>{{ page.ask }}</p>{% endif %}
     <p class="note">{{ t.reply_note }}</p>
   </section>
+  {% if page.notes %}<section class="notes">
+    <h2>{{ t.notes }}</h2>
+    <ul>{% for n in page.notes %}
+      <li>{{ n | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+    </ul>
+  </section>{% endif %}
   <script src="https://giscus.app/client.js"
     data-repo="vulcanshen/traice" data-repo-id="R_kgDOWigw9A"
     data-category="Announcements" data-category-id="DIC_kwDOWigw9M4DOavH"
@@ -27,9 +36,15 @@ layout: default
     data-reactions-enabled="0" data-emit-metadata="0" data-input-position="top"
     data-theme="{{ '/assets/giscus.css' | absolute_url }}" data-lang="{{ t.giscus }}" data-loading="lazy"
     crossorigin="anonymous" async></script>
-<section class="more">
+{% if page.from and topics.size > 1 %}<section class="more">
+  <h2>{{ t.same }}</h2>
+  <ul class="list">{% for item in topics %}{% if item.url != page.url %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endif %}{% endfor %}
+  </ul>
+</section>
+{% endif %}<section class="more">
   <h2>{{ t.next }}</h2>
-  <div class="grid">{% assign shown = 0 %}{% for item in items %}{% if item.url != page.url and shown < 2 %}{% assign shown = shown | plus: 1 %}
+  <div class="grid">{% assign shown = 0 %}{% for item in items %}{% if item.url != page.url and item.hub != true and item.from != from and shown < 2 %}{% assign shown = shown | plus: 1 %}
 {% include card.html item=item t=t %}{% endif %}{% endfor %}
   </div>
 </section>

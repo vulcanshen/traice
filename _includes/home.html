@@ -2,7 +2,7 @@
   <h1>{{ t.tagline }}</h1>
   <p>{{ t.intro }}</p>
 </div>
-{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse %}
+{% assign items = site.interviews | where: "lang", page.lang | sort: "added" | reverse | where_exp: "i", "i.hub != true" %}
 <div class="grid">{% for item in items limit: 6 %}
 {% include card.html item=item t=t %}{% endfor %}
 </div>
