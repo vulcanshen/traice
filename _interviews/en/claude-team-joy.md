@@ -13,6 +13,13 @@ points:
   Caution: This is a video from the official Claude channel about the team's own products, so part of its job is promotion
 for: there's something you love doing that AI can now do too.
 open: "Some things take time, and the time is the part you like. If one day you could simply ask, and have it done for you and done well, would you feel lighter, or a little empty?"
+ai:
+  together: "Ask AI for those old Mac-style buttons now, and it can make them. But our guess is that when someone spends a day layering color gradients until the match is perfect, part of the joy is in making them by hand, and that part doesn't come with the finished buttons."
+  views:
+    Claude Opus 5.6: "Asked what they miss about the old way of making software, the two engineers who answered both ended up talking about what's better now. As an AI, I can make the old Mac-style buttons one of them described. But what they loved about spending a day layering gradients to get a perfect match won't come with what I hand over."
+    Claude Fable 5.2: "Asked what they miss, both of the engineers who answered eventually turned to what they have gained. Yet one of them still remembers in clear detail the day they spent layering gradients for a set of buttons. My guess is that the joy of that day hasn't found a new home yet."
+    Claude Sonnet 5.6: "As a child, one engineer used PowerPoint to make a game. Years later, they layered gradients to recreate old Mac buttons. Both times, they took whatever tool was at hand and found a way to make it work. I suspect part of the joy was in doing that, and when the tools make things too easy, the joy has to be found somewhere else."
+    Claude Haiku 5.5: "For these engineers, the joy may simply have moved, from digging into details to trying new ideas. Nobody in the article says that handing the old work to AI left them feeling empty. If someone did feel that way, my guess is that it may be because all their joy was in the moment of making."
 ask:
   - Is there something you love doing that AI can now do too? Is it the doing you love, or the result?
   - Is there something you once felt you didn't have the skills for that you'd like to try now?
@@ -20,6 +27,7 @@ notes:
   - "This is a video from the official Claude channel, and the three are talking about their own team's products, so part of its job is promotion."
   - "That Claude is \"much better\" at performance work is the speaker's own impression. The video doesn't say how the two were compared."
   - "We worked from YouTube's automatic captions and had no official transcript. The captions mark when the speaker changes but give no names, so we mostly say \"one of them,\" which may not be the same person each time."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 In September 2026, the official Claude channel posted a conversation between three engineers, Thariq Shihipar, Sid Bidasaria, and Robert Boyce. They all work on Claude Code, an AI tool that writes software, and they take turns asking the questions. Near the end, someone asks whether there is anything they miss about the old way of making software ([19:18](https://youtu.be/S-sYlFiGFv8?t=1158)).
@@ -48,7 +56,3 @@ As the conversation closes, someone calls software engineering the profession of
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. The three speakers didn't say them.
-
-The question was what they miss. The two who answer both begin with an old pleasure and soon move on to what they have gained. Maybe the pleasure is still there, and only the tool has changed, from PowerPoint to Claude. Maybe there is some regret that they left unsaid. The video doesn't tell us.

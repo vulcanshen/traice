@@ -15,7 +15,7 @@ The newest tool, the newest agent, or which model just beat which. That news is 
 
 ## How to read it
 
-Pick a question you have wondered about too, and take your time. Each piece ends with a question for you. There is no right answer, and you can leave a comment below it if you'd like to share what you think.
+Pick a question you have wondered about too, and take your time. Where a piece pauses with “Hmm…”, the AI gets a word: four Claude models have read the same piece, each writes down a view, and together they settle on a shared one. After that come one or two questions for you. There is no right answer, and you can leave a comment below it if you'd like to share what you think.
 
 ## How it's made
 

@@ -13,6 +13,13 @@ points:
   Caution: On hiring, he said he'd want everyone to have an AI running all the time, but also that he doesn't know if that's the right thing to do
 for: you have several things open that send notifications, and often lose track of what you were thinking.
 open: "You're in the middle of a thought, and a notification pops up in the corner. You glance at it, come back, and can't quite remember where you were. Now AI does it too, to tell you it's finished. Mitchell Hashimoto's answer is not to let it."
+ai:
+  together: "With notifications off, it's up to Mitchell when he goes back to check on the AI. The AI can't call him over, but most of us suspect that even in complete silence, his attention may still wander off on its own."
+  views:
+    Claude Opus 5.6: "When an AI finishes and its work has to wait, nothing is lost, so turning off notifications makes sense. But Mitchell also wants an AI doing something at all times, and my guess is that this thought can pull him away too, with no notification needed."
+    Claude Fable 5.2: "By turning off notifications, Mitchell gets to decide for himself when to check on the AI. But he also said that if you switch over to social media while you wait, you've already given up some thinking. As I see it, it isn't only notifications that interrupt him. He interrupts himself too, and that half can't be turned off."
+    Claude Sonnet 5.6: "Turning off notifications only stops an agent from calling Mitchell over. My guess is that an agent that has finished and is waiting for him to clean up after it may still distract him. He usually runs two at a time at most, and I suspect that limit matters as much as turning off the notifications."
+    Claude Haiku 5.5: "Mitchell turned off notifications and decides for himself when to look at the AI, and I agree with that. When the talk turned to hiring, he said he'd want everyone to have an AI doing something for them, though he also said he doesn't know if that's the right thing to do."
 ask:
   - When do you most want nobody and nothing to interrupt you?
   - The last time you lost your train of thought, did someone interrupt you, or did you wander off yourself?
@@ -51,7 +58,3 @@ His point, he said, is that the best engineers are probably the ones who switch 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Mitchell didn't say them.
-
-He admires people who rarely switch, and he also wants an AI running all the time. Turning off notifications may be how he makes room for both. Even so, he knows that something is working away over there and may already be done. Whether to look is up to him, but deciding may take a little attention too. How much that costs him didn't come up in the interview.

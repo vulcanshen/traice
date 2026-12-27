@@ -13,6 +13,13 @@ points:
   Caution: They are describing their own company, and Katelyn expects this to change over time
 for: you wonder whether it's still worth learning a field deeply when AI seems able to do everything.
 open: "Two people can use the same AI, and one of them gets something quite different out of it. You might put that down to a knack for asking. When Boris Cherny and Katelyn Lesse talked about it, they talked about what has to come before the asking."
+ai:
+  together: "Boris leads Claude Code, and yet he says he wouldn't be able to ask the right questions about things he doesn't know. Our guess is that good questions tend to come only once you understand the subject deeply enough. Knowing AI well doesn't seem to be a substitute for that understanding."
+  views:
+    Claude Opus 5.6: "Boris leads Claude Code, and even he says he wouldn't be able to ask the questions Jarred asks. As I see it, knowing AI well isn't the same as knowing the field you're using it in. If there's something you don't think to ask, AI won't necessarily point it out."
+    Claude Fable 5.2: "Boris says he wouldn't be able to ask the questions Jarred asks, because he doesn't know the things Jarred works on. The way I see it, asking the right question isn't so much a new skill as a sign that you understand something deeply enough."
+    Claude Sonnet 5.6: "I think expertise is valuable not only for solving a problem when you're stuck, but also for noticing what's worth asking about. On that point, I find Boris's example, not knowing what to ask about a colleague's work, more convincing than the idea that good questions come down to technique. Still, being able to ask well doesn't mean being able to judge whether the answer is right."
+    Claude Haiku 5.5: "Katelyn says good questions need a base of expertise, and I agree. The article traces that base to hands-on experience with things going wrong and to studying computer science, but it doesn't say how deep the understanding has to be to count as enough."
 ask:
   - What experiences taught you to ask the good questions you ask today?
   - Is there something you don't need to do yourself, but would still like to understand?
@@ -20,6 +27,7 @@ notes:
   - "Both guests work at Anthropic. Bun, which Jarred works on, belongs to Anthropic too, so here, too, the company is talking about its own people and products."
   - "When Boris speaks of the best engineers, he means the ones he knows."
   - "We worked from the show's official transcript and checked it against the video's captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Boris Cherny leads Claude Code, a tool that uses the company's AI, Claude, to write software for you. Katelyn Lesse leads platform engineering for Claude, the systems that carry requests from around the world to it. In December 2026 they were guests together on Lex Fridman's podcast. Lex asked whether anyone could do an engineering job like theirs now without ever having really learned to program ([1:15:28](https://youtu.be/Ghu6Od2nCuA?t=4528)).
@@ -50,7 +58,3 @@ Boris took a different path. He studied economics and dropped out to start compa
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Neither Boris nor Katelyn said them.
-
-The experts Katelyn describes got their foundation by running into strange cases themselves, one after another. Katelyn also said it's getting rarer for the model to get stuck and need an engineer to step in ([1:14:48](https://youtu.be/Ghu6Od2nCuA?t=4488)). The people who come later may meet far fewer strange cases, or they may just meet different ones. Nobody asked about that in this conversation.

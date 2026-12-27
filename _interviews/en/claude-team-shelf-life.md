@@ -13,6 +13,13 @@ points:
   Caution: This is a video from the official Claude channel about the team's own products, so part of its job is promotion
 for: you've put a lot of work into something that later wasn't needed.
 open: "Have you ever made something that everyone found useful, until one day nobody opened it anymore? For one team of engineers, something they build may no longer be needed a year later."
+ai:
+  together: "The to-do list disappeared, and the tool Claude uses to ask people questions isn't used as much as it was. Both look like things that went out of date. But we think \"out of date\" is too broad a label. Things stop being needed for different reasons, and the problem they were meant to solve doesn't necessarily go away with them."
+  views:
+    Claude Opus 5.6: "The to-do list is gone, but when the AI is given five things to do, all five still have to get done. The question tool is used less, and now a web page does the asking. As I see it, the engineers let go of the method, while the problems they wanted to solve never went away."
+    Claude Fable 5.2: "The to-do list disappeared because the models didn't really need it anymore. The question tool is used less because the person who made it switched to having Claude make a web page that asks the questions. The article covers them in separate sections but doesn't point out that the reasons differ. To me, these are two different situations."
+    Claude Sonnet 5.6: "The to-do list disappearing doesn't mean building it was a waste. It filled a gap back when the model would do three of the five things it was given and then stop. Tools like this are built to make up for what AI can't do yet. When nobody needs one anymore, that actually shows AI has fewer shortcomings than it did."
+    Claude Haiku 5.5: "Things going out of date is to be expected, and I agree with being ready to let go of them. But one of the engineers also says they don't think most products go out of date this fast. To me, not everything has to be treated as if it will disappear."
 ask:
   - If what you're making now were no longer needed in a year, would you still want to make it?
   - Of the things you've made that are no longer used, is there one you still remember? What is it that you remember?
@@ -20,6 +27,7 @@ notes:
   - "This is a video from the official Claude channel, and the three are talking about their own team's products, so part of its job is promotion."
   - "One of them also says they don't think most products go out of date this fast. Other teams, and other kinds of work, may be very different."
   - "We worked from YouTube's automatic captions and had no official transcript. The captions mark when the speaker changes but give no names, so we mostly say \"one of them,\" which may not be the same person each time."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 In September 2026, the official Claude channel posted a conversation between Thariq Shihipar, Sid Bidasaria, and Robert Boyce. All three are engineers on the team behind Claude Code, an AI tool that writes software. They ask each other questions about how the past year has changed their work.
@@ -52,7 +60,3 @@ One of them also says they don't think most products have such a short shelf lif
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. The three speakers didn't say them.
-
-How the to-do list disappeared takes only a sentence or two to tell. The person who spent so long on the question tool, and now uses it less, mentions that as if it were quite ordinary ([6:21](https://youtu.be/S-sYlFiGFv8?t=381)). Being unattached may be something you bring to the work, or something that comes only after enough things have disappeared. The video doesn't say which it was for this team.

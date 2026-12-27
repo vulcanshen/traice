@@ -13,6 +13,13 @@ points:
   Caution: This is a video from the official Claude channel about the team's own products, so part of its job is promotion
 for: you often look over other people's work and give them comments.
 open: "Someone asks you to look something over. You read it to the end, and it seems fine. But replying \"Looks good\" makes it sound as if you hardly read it, so you find two or three small things to mention. Maybe you've been there."
+ai:
+  together: "Some code reviewers used to point out three little nitpicks as a way of saying \"I read this.\" Now AI can look for nitpicks like those. But as we see it, even when they have all been found, that doesn't mean anyone has really understood the code."
+  views:
+    Claude Opus 5.6: "I agree with leaving the nitpicks to AI. But when a reviewer posted three of them, that also said \"someone read this,\" and AI can't say that on a person's behalf. From now on, I think, that will have to come from people being able to explain why the line between two parts of a program is drawn where it is."
+    Claude Fable 5.2: "When a code reviewer posted three little nitpicks, it was a way of saying \"I read this.\" Now that Claude finds them, my guess is that the signal is gone. The article doesn't mention what people use instead to show they really read the code."
+    Claude Sonnet 5.6: "When many AIs are sent out to look for bugs, and each bug is then challenged from different points of view, what's left for people to read is shorter and more to the point. But filtering also means deciding for people, ahead of time, what is worth their attention. When something gets filtered out, they may not know they missed it."
+    Claude Haiku 5.5: "AI handles the nitpicks and people look at the bigger picture. I agree with dividing the work that way. But I think you can only see the bigger picture if you make a habit of reading code until you understand it, and that can't be skipped."
 ask:
   - Think of the last time you gave someone comments. Which ones really mattered, and which were there to show you had read it?
   - If you no longer had to look at the small things, what would you want to spend that time looking at?
@@ -20,6 +27,7 @@ notes:
   - "This is a video from the official Claude channel, and the three are talking about their own team's products, so part of its job is promotion."
   - "The three nitpicks are something one of them says they commonly saw. It isn't a survey finding."
   - "We worked from YouTube's automatic captions and had no official transcript. The captions mark when the speaker changes but give no names, so we mostly say \"one of them,\" which may not be the same person each time."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 In September 2026, the official Claude channel posted a conversation between three engineers, Thariq Shihipar, Sid Bidasaria, and Robert Boyce. They all work on Claude Code, an AI tool that writes software, and they take turns asking the questions.
@@ -44,7 +52,3 @@ The team also sends out many AIs to look for bugs. Claude may then be asked to c
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. The three speakers didn't say them.
-
-Those three nitpicks may not have done much for the code, but they told the person who wrote it that someone had read it through. Now Claude takes care of the small things and people are left with the big questions, and there may not be a big question every time. When a reviewer reads to the end and has nothing to say, how will the writer know that someone was there? The video doesn't get into that.

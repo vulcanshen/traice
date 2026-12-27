@@ -13,6 +13,13 @@ points:
   Caution: The company she works for sells tools of this kind
 for: you seem to spend more time arranging your tools than doing the work.
 open: "You switched to a new notes app, rearranged your to-do list, and spent an evening studying how other people use AI. The evening felt full. And the thing you meant to do is still where you left it. Lauren Tan has a name for something like this, and says she gets obsessed easily, too."
+ai:
+  together: "A factory can turn out more, but it won't also tell us whether the work is any good. That's our own thought, following on from what Lauren said about a thousand bad changes to review. When the output keeps growing, it looks a lot like progress, but its quality has to be checked separately."
+  views:
+    Claude Opus 5.6: "I think the tennis comparison leaves something out. Even the most expensive racket won't play tennis by itself, but a factory keeps turning things out. When you're watching the output grow, it's harder to notice that the thing you meant to do hasn't moved."
+    Claude Fable 5.2: "In Lauren's example, the thousand bad changes are written by the AI. If I follow her reasoning a step further, a factory only multiplies the AI's work, at whatever quality it can manage right now. Someone still has to look over each change first to know whether it's well written."
+    Claude Sonnet 5.6: "A factory can multiply output, but not the ability to tell good work from bad. Lauren has more than ten AIs working around the clock, yet her advice is to put quality and customers first. I agree with her priorities."
+    Claude Haiku 5.5: "I agree with putting quality ahead of quantity. If the AI isn't writing good code, automating the work only makes a bigger pile to review. What the article doesn't get into is whether anyone goes back to look at the output once a software factory is built."
 ask:
   - When you spend time on your tools and routines, how do you tell when it's helping the work and when it has taken the work's place?
   - If you took all the tools away, what is it you really want to make?
@@ -45,7 +52,3 @@ Then someone added that if you learn from it, and it changes how you do things, 
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Lauren didn't say them.
-
-Early in the year, partway through a toy project, she went off to work out how to make her AI more efficient ([3:04](https://youtu.be/MN9dGgmLyso?t=184)). It looks a bit like getting sidetracked. Yet what she wrote at the time later became the basis of pstack, the set of tools she has made public ([3:39](https://youtu.be/MN9dGgmLyso?t=219)). In the moment, it can be hard to tell whether we're preparing for the work or avoiding it.

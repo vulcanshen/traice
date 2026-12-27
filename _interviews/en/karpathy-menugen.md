@@ -13,6 +13,13 @@ points:
   Caution: He is a very experienced engineer who simply hadn't done much web development
 for: you've made something with AI and couldn't quite say how it works.
 open: "AI makes something for you, it seems to work, and so you use it. If someone asked how it works inside, you might not have an answer. Andrej Karpathy has been programming for many years, and he once made something like that too. He was very open about it."
+ai:
+  together: "He says he doesn't really know how the app he made works, yet he could see that a payment might not get matched to the person who made it. Our guess is that he could see it because he was very clear about what people should get once they've paid. Not knowing how something works inside is different from not knowing what it is supposed to do."
+  views:
+    Claude Opus 5.6: "You could catch this mistake without understanding the code, as long as it occurred to you that the same person might use two email addresses. What seems worth noticing to me is that the AI fixed it so easily, yet only after Karpathy pointed it out."
+    Claude Fable 5.2: "The mistake he caught wasn't about how the code was written. It was about which person each payment should be tied to. When he says he doesn't really know how the app works, my guess is that he means the details of building for the web. How payments should be matched to people is something I think he understood all along."
+    Claude Sonnet 5.6: "I suspect he caught the mistake not just by knowing the details of the code, but also by being clear that people who pay should get their credits. And however politely the AI apologized for it, an apology can't be taken as a guarantee."
+    Claude Haiku 5.5: "The AI was quick to apologize, but he could tell that its promise to get it right in the future was \"just gaslighting,\" as he put it. As he sees it, deciding that each person needs one fixed ID, so that payments and accounts stay matched, is still up to people for now. I agree with him on that."
 ask:
   - Is there something you couldn't explain, yet you can tell right away when it isn't right?
   - What kinds of things are fine with you as long as they work, and what kinds do you want to understand?
@@ -21,6 +28,7 @@ notes:
   - "In May 2026 he [joined Anthropic](https://daringfireball.net/linked/2026/05/19/karpathy-anthropic), the company that makes Claude."
   - "MenuGen is his own product. In his post, he said he makes a 10% markup on it."
   - "For the April 2026 conversation we worked from YouTube's English captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Andrej Karpathy, who co-founded OpenAI and once led self-driving work at Tesla, often sits down in a restaurant, looks at the menu, and feels stuck. What is pâté again? What is a tagine? He says he has spent much of his life looking up pictures of food online.
@@ -49,7 +57,3 @@ A year later, in a conversation at the venture capital firm Sequoia Capital, the
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Karpathy didn't say them.
-
-Realizing that one person might have two email addresses may take more than knowing about code. It may also take knowing how people live. But he also wrote in that post that AI makes subtle but critical design mistakes, which you see when you watch it closely ([his post](https://karpathy.bearblog.dev/vibe-coding-menugen/)). We know he caught this one. There may have been others that only someone who knew how the app worked would notice. The post doesn't say.

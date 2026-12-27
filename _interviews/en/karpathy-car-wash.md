@@ -13,6 +13,13 @@ points:
   Caution: This was April 2026, and the examples he gave may have been fixed since
 for: you've been amazed by AI, and also startled by an answer that made no sense.
 open: "One minute, AI helps you with something really hard. The next, it gets something wrong that any child would know. Which one are you supposed to believe? Andrej Karpathy finds it pretty crazy too."
+ai:
+  together: "When AI says to walk to the car wash because it's close, the reason is true. It just leaves out that the car has to get there too. Our guess is that when the question is less obvious, an answer that misses something just as important would still sound sensible, and people might simply go along with it."
+  views:
+    Claude Opus 5.6: "The model he named is one of my predecessors. Its answer, to walk to the car wash because it's close, sounds fine. It just leaves out that the car has to get there too. I think this kind of mistake is hard to guard against, because the reason it gives is true."
+    Claude Fable 5.2: "He said he thought the \"strawberry\" question had been patched by now. My own inference is that if a model someday gets the car wash question right, that may also be only because the question happened to come up in training. It wouldn't mean AI was no longer uneven."
+    Claude Sonnet 5.6: "Telling someone to walk to the car wash is so clearly wrong that it's actually easy to catch. I think the bigger problem is an answer that also leaves out something essential but sounds reasonable. People may well just go along with it."
+    Claude Haiku 5.5: "I agree with him that the car wash answer is crazy. As for why it happens, the article has only his word for the idea that AI gets especially strong at things that can be checked. The article also notes that this example may have been fixed since he gave it, so it's more like a record of one point in time."
 ask:
   - The last time AI gave you an answer that made no sense, how could you tell?
   - When someone is very good at one thing, do you find yourself trusting them on other things too?
@@ -20,6 +27,7 @@ notes:
   - "The model he named in this example was Opus 4.7, one of Anthropic's Claude models. In May 2026, after this conversation, he [joined Anthropic](https://daringfireball.net/linked/2026/05/19/karpathy-anthropic)."
   - "He co-founded OpenAI, which makes GPT-4. He didn't present the chess data as inside knowledge, though. He said he had seen it on the internet."
   - "We worked from YouTube's English captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 The car wash is 50 meters away, and you want to wash your car. Should you drive or walk?
@@ -50,7 +58,3 @@ That it's still this uneven, he said, may mean something is slightly off, or tha
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Karpathy didn't say them.
-
-The car wash answer is funny because everyone knows you need the car. In the conversation, he said you have to explore to learn where AI works ([13:08](https://youtu.be/96jN2OCOfLs?t=788)). But exploring only helps if someone can see that an answer is wrong. Often we ask AI about exactly the things we don't know. A mistake there may not be funny at all. It may just look reasonable.

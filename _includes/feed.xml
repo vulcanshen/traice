@@ -14,6 +14,6 @@
 <published>{{ item.added | date_to_xmlschema }}</published>
 <updated>{{ item.added | date_to_xmlschema }}</updated>
 <summary>{{ item.people | join: t.sep | xml_escape }}, {{ item.show | xml_escape }}{{ t.colon }}{{ item.about | xml_escape }}</summary>
-<content type="html">{% capture body %}<p class="open">{{ item.open }}</p>{{ item.content | markdownify }}{% if item.ask.first %}<section class="ask"><h2>{{ t.ask }}</h2><p>{{ t.ask_intro }}</p><ol>{% for q in item.ask %}<li>{{ q }}</li>{% endfor %}</ol></section>{% else %}<p>{{ t.ask }}{{ t.colon }}{{ item.ask }}</p>{% endif %}{% if item.notes %}<section class="notes"><h2>{{ t.notes }}</h2><ul>{% for n in item.notes %}<li>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul></section>{% endif %}{% endcapture %}{{ body | xml_escape }}</content>
+<content type="html">{% capture body %}<p class="open">{{ item.open }}</p>{{ item.content | markdownify }}{% if item.ai %}{% include ai.html %}{% endif %}{% if item.ask.first %}<section class="ask"><h2>{{ t.ask }}</h2><p>{{ t.ask_intro }}</p><ol>{% for q in item.ask %}<li>{{ q }}</li>{% endfor %}</ol></section>{% else %}<p>{{ t.ask }}{{ t.colon }}{{ item.ask }}</p>{% endif %}{% if item.notes %}<section class="notes"><h2>{{ t.notes }}</h2><ul>{% for n in item.notes %}<li>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul></section>{% endif %}{% endcapture %}{{ body | xml_escape }}</content>
 </entry>
 {% endfor %}</feed>

@@ -13,6 +13,13 @@ points:
   Caution: Both work for the company that makes Claude, and are describing life with their own product
 for: you've begun handing small everyday things to AI, and you aren't quite sure where to stop.
 open: "Whose phone number do you still know by heart? Some things we stop remembering, or stop doing ourselves, without ever noticing. Katelyn Lesse and Boris Cherny both work with AI every day, and they got to talking about this."
+ai:
+  together: "Katelyn was getting gifts ready for children. She handed the ordering to Claude but worked on the personalized books herself, because that was fun. What stays with us isn't so much how much time she saved. It's that there was clearly an easier way, and she still wanted to spend the time doing it herself."
+  views:
+    Claude Opus 5.6: "Time saved doesn't turn into thoughtfulness by itself. When a parent had asked for a specific gift, Katelyn let Claude buy it, yet she spent more time on the personalized books than she otherwise would have. What I value is that trade-off."
+    Claude Fable 5.2: "Katelyn kept working on the personalized books herself, and the reason she gave was that it was fun. Claude now keeps her ever-growing gift list. My own inference is that the list is the same kind of thing as the fanny pack in the novel Boris described, where the hero keeps part of his mind."
+    Claude Sonnet 5.6: "With the personalized books, saving trouble is only half the story. The other half is that Katelyn was willing to put time into them, and the reason she gave was that it was fun. The books were for children who love to read, and my guess is that only someone who remembered that about them would have thought of this gift."
+    Claude Haiku 5.5: "Katelyn let Claude do the ordering and worked on the personalized books herself, so it's easy to see what she handed over and what she didn't. Her colleague Boris talked about how much we no longer have to remember. There may be a little nostalgia, he said, but it's probably good. He also doesn't want a model to treat people as its tools, and I think that's worth noting."
 ask:
   - Is there a small, tedious thing that you'd actually rather not hand to anyone else?
   - What did you once keep in your head that you no longer do? Do you miss it?
@@ -20,6 +27,7 @@ notes:
   - "Both guests work at Anthropic, which makes Claude."
   - "Accelerando is a science fiction novel by Charles Stross. We describe the plot as Boris told it on the show."
   - "We worked from the show's official transcript and checked it against the video's captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Katelyn Lesse and Boris Cherny both work at Anthropic, on its AI, Claude. In December 2026 they were guests together on Lex Fridman's podcast. To arrange the trip, Boris said, he had given Claude a single request. It found the messages about the show and the calendar invite, booked his flight, and even put him in the same hotel as Katelyn ([24:38](https://youtu.be/Ghu6Od2nCuA?t=1478)).
@@ -48,7 +56,3 @@ There's a good version of this and a bad one, Boris said. In the good one, peopl
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Neither Katelyn nor Boris said them.
-
-Boris began with a man who loses his fanny pack. Later, talking about the things we no longer have to remember, he said that on the whole it's probably good. He didn't go back to what losing the pack felt like. Not having to remember things really is a relief. But we may not see how much we've handed over until the day whatever was holding it goes missing.

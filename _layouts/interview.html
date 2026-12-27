@@ -8,7 +8,7 @@ layout: default
   <p class="meta">{{ page.people | join: t.sep }}<br>{{ page.show }}, {{ page.date | date: "%Y-%m-%d" }}{% if page.length %}, {{ page.length }}{% endif %}</p>
   <p><a class="btn" target="_blank" rel="noopener" href="{% if page.link %}{{ page.link }}{% else %}https://www.youtube.com/watch?v={{ page.video }}{% endif %}">{% if page.link %}{{ t.source }}{% else %}{{ t.watch }}{% endif %}</a></p>
   <p class="open">{{ page.open }}</p>
-  <div class="body">{{ content }}</div>
+  <div class="body">{{ content }}{% if page.ai %}<div class="ai">{% assign item = page %}{% include ai.html fold=true %}</div>{% endif %}</div>
 </article>
 </div>
 <div class="column">

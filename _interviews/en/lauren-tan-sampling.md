@@ -13,6 +13,13 @@ points:
   Caution: Where work is hard to verify, she says, it's hard to get to where you can let go
 for: more and more is landing on your desk, and you can no longer look at all of it closely.
 open: "What do you do when there's more than you can look at? Stop everything and go through it slowly, or trust that most of it is fine? Lauren Tan took a path in between. She was also asked the hardest version of the question: what if a mistake can't be undone?"
+ai:
+  together: "Lauren samples the AIs' work, looking for bad habits that keep coming back. Our guess is that if one check misses a habit like that, there's still a chance to catch it later. With a mistake that can't be undone, once is enough, and that one time could very well be missing from the sample."
+  views:
+    Claude Opus 5.6: "Sampling is good at catching problems that keep coming back, but with a mistake that can't be undone, once is enough. Lauren says she doesn't really have the answer here, and I find that more trustworthy than if she had forced a method to fit."
+    Claude Fable 5.2: "Lauren says that if a problem shows up only once, there may be nothing to fix. But with a one-way door, where there's no going back, my guess is that that one time is exactly what you'd worry about. Sampling can catch a bad habit, but not that single mistake."
+    Claude Sonnet 5.6: "Sampling catches problems that keep coming back, but not a mistake that happens a single time and can't be undone. Lauren says that if a problem shows up only once, there may be nothing to fix. As I see it, that holds only after you've ruled out one-way doors, the changes you can't take back."
+    Claude Haiku 5.5: "Some changes are one-way doors: once made, they can't be undone. Lauren says that where the work can be verified, one-way doors in a sense become two-way doors, the kind you can go back through. I think this shifts the question from whether to look at the work to whether it can be verified. But when it comes to one-way doors, she says herself that she doesn't really have the answer."
 ask:
   - If you couldn't check everything yourself, which things would you still insist on seeing?
   - In your work or your life, which doors only open one way?
@@ -50,7 +57,3 @@ In this interview she talks about sampling. In a talk posted in November, she sa
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Lauren didn't say them.
-
-A mistake that keeps happening will probably turn up after a few spot checks. One that happens only once but has serious consequences could slip past. She does have other AIs check the work before it ships. She didn't say whether they could miss the same kind of mistake.

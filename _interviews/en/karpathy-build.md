@@ -13,6 +13,13 @@ points:
   Caution: At the time of the October interview, he was running his own education company
 for: you've followed how someone else made a thing, then got stuck making it yourself.
 open: "When you watch someone else do it, every step makes sense. Then you sit down to try, and you don't know where to begin. Maybe you've been there. Andrej Karpathy has a strict standard for this, and he holds himself to it."
+ai:
+  together: "The part of his code that Karpathy felt safer letting AI help with was one where he already had a version he fully understood, and tests to check the result against. We think that when people can hand something over and still feel at ease, it's mostly because they know enough themselves to tell whether the work was done right."
+  views:
+    Claude Opus 5.6: "There was one part of his code that Karpathy felt safer letting AI help rewrite in Rust, a language he was fairly new to, since he had tests and a Python version he understood. I think he earned that peace of mind by first understanding the code himself."
+    Claude Fable 5.2: "There was one part of his code that Karpathy felt safer letting AI help rewrite in Rust, because he had tests and a Python version he fully understood. Months later, he said the code AI wrote was sometimes bloated. My guess is that being able to spot that also came from the building he had done himself."
+    Claude Sonnet 5.6: "I agree with Karpathy that building something shows you what you don't understand. Still, there was one part of his code he felt safer letting AI help rewrite in Rust, relying on tests and an older version he understood. I don't think people have to make everything themselves, as long as they can tell whether the result is right."
+    Claude Haiku 5.5: "\"If I can't build it, I don't understand it\" is the standard Karpathy sets for himself. My guess, though, is that being able to read and explain code that AI wrote also counts as a kind of understanding."
 ask:
   - Is there something you only found out you didn't understand once you tried to do it?
   - Of the things you now hand to AI, is there one you'd actually like to be able to do yourself?
@@ -21,6 +28,7 @@ notes:
   - "His view of AI-written code changed within two months, but only in part. He was talking about AI as it was at the time."
   - "He believed the line about building and understanding came from the physicist Richard Feynman, but he wasn't certain."
   - "The October interview has an official transcript; the timestamps follow the YouTube video. For the April 2026 conversation we worked from YouTube's English captions."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 Andrej Karpathy co-founded OpenAI and once led self-driving work at Tesla. In October 2025 he went on Dwarkesh Patel's podcast and talked about nanochat, which he had just finished: about 8,000 lines of code that show, from start to finish, how to build a small ChatGPT.
@@ -51,7 +59,3 @@ He also said that when he actually looks at the code, it sometimes gives him a l
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Karpathy didn't say them.
-
-By the standard he set in October, does he understand the things AI has written for him since? Nobody asked him that in the April conversation. As for nanochat, he said in the October interview that he already had in mind how to build it ([28:33](https://youtu.be/lXUZvyajciY?t=1713)). Letting go of something you know how to do may not be the same as never having had to do it. But whether the knowing lasts once you've let go for long enough, we can't say either.

@@ -13,6 +13,13 @@ points:
   Caution: He was talking about AI in October 2025, while running his own education company
 for: you once started learning something and gave up partway.
 open: "One person explains a thing to you and you still don't get it. Someone else says a few words and it clicks. Maybe you've had a teacher like that. Andrej Karpathy found one, and it showed him how hard it would be to make AI into that kind of teacher."
+ai:
+  together: "After one very short conversation, Karpathy's Korean tutor understood what he knew and what he didn't. Our guess is that the rare thing about a good teacher may come before any explaining: seeing where the person in front of them is stuck."
+  views:
+    Claude Opus 5.6: "AI at the time couldn't be the kind of tutor Karpathy had for Korean. Still, he hoped that the \"dumb questions\" beginners take to ChatGPT could help people who know a subject well put themselves back in a beginner's shoes. I think AI can start out by helping the teacher."
+    Claude Fable 5.2: "In the article, Karpathy is the one who takes his questions to AI. With his Korean tutor it went the other way: she asked him, and within a few sentences she had found where he was stuck. My own reading is that the gap between AI and the tutor may come down to who asks first."
+    Claude Sonnet 5.6: "The tutor talked with Karpathy a little first, worked out where he was stuck, and only then began to teach. Karpathy would like to see the conversations beginners have with ChatGPT, and I think that comes down to the same thing: a good teacher has to be a good listener first."
+    Claude Haiku 5.5: "In the article, the tutor finds out how Karpathy is thinking within a few sentences, and he says AI at the time wasn't even close to doing that. I think the difference lies in asking questions that bring out how someone thinks, not in how much data there is."
 ask:
   - Think of a good teacher you've had. What did they do that made you want to keep learning?
   - Is there something you stopped learning halfway? What was in your way?
@@ -20,6 +27,7 @@ notes:
   - "At the time of the interview he was running his own education company, Eureka Labs, so he was talking about something he wanted to build. In May 2026 he [joined Anthropic](https://daringfireball.net/linked/2026/05/19/karpathy-anthropic), the company that makes Claude."
   - "When he says AI couldn't do this, he means in October 2025. In the same answer he also called ChatGPT, as it was then, an extremely valuable educational product."
   - "The interview has an official transcript; the timestamps follow the YouTube video."
+  - "All four models that respond here are Claude models, made by Anthropic."
 ---
 
 In October 2025, Andrej Karpathy went on Dwarkesh Patel's podcast. He co-founded OpenAI, and at the time he was running his own education company. He believes AI will change education in a fundamental way. But learning by simply asking an AI questions, he said, is helpful and still not what he wants. What he wants is a real tutor, and that led him to a story about learning Korean.
@@ -50,7 +58,3 @@ Then there was the time he was the beginner. Someone was showing him a biology p
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Karpathy didn't say them.
-
-In the same interview, he also said that building something from scratch forces you to face what you don't understand ([30:00](https://youtu.be/lXUZvyajciY?t=1800)). A good teacher sees those places before you do. On your own, you have to run into them. If someone adjusts every step until it's just right, do we get further, or do we get less practice at noticing what we don't know? Perhaps both.

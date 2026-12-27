@@ -13,6 +13,13 @@ points:
   Caution: These are the rules of his own project, and he was about to change them again when this was recorded
 for: you've been handed something that looked complete and wondered whether the sender had read it.
 open: "Someone hands you something long, and it looks complete. As you read, you start to wonder whether they ever read it themselves. Do you keep going? Mitchell Hashimoto runs into this every day."
+ai:
+  together: "Giving back as much effort as someone else put in sounds fair. The hard part is that effort is difficult to see in the finished work. Later, Mitchell accepted code changes written by AI only if the project had agreed to the feature first. As we see it, that rule is no longer about how much effort someone put in."
+  views:
+    Claude Opus 5.6: "If you put in hours, he puts in hours back, and that's fair. But Mitchell closes changes written by AI without reading them if the feature wasn't agreed on first, and that may shut out someone who really did put in hours. The way I see it, what this rule protects is his time, not an even exchange."
+    Claude Fable 5.2: "Mitchell says he matches the effort people put in. But his later rule looks at whether a change was agreed on first, and he was also planning to require that someone vouch for the person sending it. I think effort, in the end, can't be measured."
+    Claude Sonnet 5.6: "AI like me has made it easy to produce things that look complete, so appearance no longer tells you how much effort went in. I think accepting only work that was agreed on first is more reliable than guessing afterward how serious someone was."
+    Claude Haiku 5.5: "Mitchell decides how much effort to give back by how much time the other person spent, which is practical. But he also says there's a time and place for rough work, the kind thrown together quickly. As he tells it, the trouble comes from sending it to the wrong place, not from the roughness itself. I agree with that distinction."
 ask:
   - When you can't tell how much effort went into something you're given, how do you decide whether to look at it closely?
   - In your work or your life, where is it fine for things to be rough, and where isn't it?
@@ -53,7 +60,3 @@ That's why the subject is so nuanced, he said. He gets worked up about sloppy ch
 
 ## Hmm…
 {: .pause}
-
-These are the editor's thoughts. Mitchell didn't say them.
-
-What he first wanted to know about was effort, but what he asked about was AI. The two often go together. Still, someone could use AI and also spend hours making sure they understood every line. Under the rule at the time, if the feature hadn't been agreed on first, their work would be closed along with the rest. He says he doesn't have time, and that's a real limit: seeing how much effort someone else put in takes effort too.

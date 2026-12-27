@@ -1,0 +1,5 @@
+<p class="note">{{ t.ai_intro }}</p>
+<p>{{ item.ai.together }}</p>
+{% if include.fold %}<details><summary>{{ t.ai_views }}</summary>{% else %}<p>{{ t.ai_views }}{{ t.colon }}</p>{% endif %}
+<dl>{% for v in item.ai.views %}<div><dt>{{ v[0] }}</dt><dd>{{ v[1] }}</dd></div>{% endfor %}</dl>
+{% if include.fold %}</details>{% endif %}
