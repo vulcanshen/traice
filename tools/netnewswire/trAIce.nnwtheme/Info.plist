@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ThemeIdentifier</key>
+	<string>io.github.vulcanshen.traice.theme</string>
+	<key>Name</key>
+	<string>trAIce</string>
+	<key>CreatorHomePage</key>
+	<string>https://vulcanshen.github.io/traice/</string>
+	<key>CreatorName</key>
+	<string>trAIce</string>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
