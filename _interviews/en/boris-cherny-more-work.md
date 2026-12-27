@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:47:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny thought that once he had automated his work, he'd have nothing left to do and could go make miso. Instead, the more he automates, the more work there is, and he's still trying to understand why.
 points:
   Experience: He kept six AIs running at once, and his attention broke into pieces

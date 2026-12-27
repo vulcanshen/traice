@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:44:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny asked AI to rewrite an entire app, and more than two weeks later it was still running. Giving AI a way to check its own work, he says, is probably the single most important thing people don't get right.
 points:
   Experience: He gave AI the job of rewriting an app, and by the time of this conversation it had been running for over two weeks

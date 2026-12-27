@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:57:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny used to insist on finishing the last 10% of his code himself. Then he stopped writing by hand. He expected to miss it, and he didn't, though not everyone on his team found it so easy.
 points:
   Experience: One day he realized he hadn't opened his code editor in about a month

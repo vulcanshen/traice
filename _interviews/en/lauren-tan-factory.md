@@ -6,7 +6,6 @@ date: 2026-12-11
 added: 2026-12-27 12:54:00 +0800
 video: 7_kbBlaCQ9k
 from: lauren-tan-matt-pocock
-rss: false
 about: Many people want to build a "factory" where AI works automatically. Lauren Tan tells people who are still building a product to leave it alone for now, and says she gets obsessed easily herself.
 points:
   Experience: When she gets into something she can't stop. She'll watch a show for 12 hours a day

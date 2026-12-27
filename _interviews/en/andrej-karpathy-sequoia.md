@@ -7,7 +7,6 @@ added: 2026-12-26 10:00:00 +0800
 length: 30 min
 video: 96jN2OCOfLs
 hub: true
-updated: 2026-12-27 15:00:00 +0800
 about: Andrej Karpathy firmly believes that if he can't build something, he doesn't understand it. Later he couldn't remember the last time he had corrected the AI's code. Here are the topics drawn from his conversations and his own writing. Each one stands on its own.
 points:
   Experience: In October 2025 he said AI wasn't much help on his own project. By December he couldn't remember the last time he had corrected it

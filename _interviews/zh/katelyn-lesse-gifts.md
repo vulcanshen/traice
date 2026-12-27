@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:55:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Katelyn Lesse 讓 AI 記著送禮清單，自己把時間花在替小孩做書。同事 Boris Cherny 想的是，那些不必再記的事，忘了是好是壞。
 points:
   經歷: Katelyn 把下單的事交給 AI，留下做書的部分，因為那很好玩

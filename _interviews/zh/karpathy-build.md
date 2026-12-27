@@ -6,7 +6,6 @@ date: 2025-10-17
 added: 2026-12-27 12:53:00 +0800
 video: lXUZvyajciY
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy 一直深信，自己做不出來就是不懂。在 podcast 上這樣說之後大約兩個月，他把越來越多程式交給 AI 寫。
 points:
   經歷: 他花了一個多月，很多地方自己動手，寫出一套示範怎麼做小型 ChatGPT 的程式

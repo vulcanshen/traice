@@ -6,7 +6,6 @@ date: 2026-11-14
 added: 2026-12-27 12:33:00 +0800
 video: O_zcc6Xl12g
 from: lauren-tan-matt-pocock
-rss: false
 about: 一場演講的標題，聽起來像在說別人寫的程式都是垃圾。從頭看完，Lauren Tan 談的是另一件事，標題也是 AI 幫她想的。
 points:
   經歷: 有人來信要題目，她不知道要叫什麼，就請 AI 幫忙想

@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:58:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto wasn't very impressed the first time he tried AI for writing code. Later, afraid of falling behind, he did his work by hand and then made himself get the same quality out of AI.
 points:
   Experience: He finished each piece of work himself, then worked out how to get AI to do it too, which more than doubled the effort

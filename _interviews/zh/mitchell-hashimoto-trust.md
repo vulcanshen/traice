@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:40:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto 的軟體專案原本誰都可以送修改進來。AI 讓這件事變得太容易之後，他打算改成要有人替你擔保。
 points:
   經歷: 他的專案從請大家說明有沒有用 AI，一路改到準備要求每個人都要有人擔保

@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:52:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto's software project gets a flood of careless work made with AI. He wanted to let the effort people put in decide how much effort he gives back.
 points:
   Experience: Low-quality AI changes piled up until he thought about taking none from outside, and he began closing any that hadn't been agreed on first

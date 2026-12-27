@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:31:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny learned to code because he wanted to cheat on his math tests in middle school. As the math got harder, he ended up learning a language much closer to the machine.
 points:
   Experience: He learned to program on a calculator to do better on tests, and by calculus he had to learn a harder language

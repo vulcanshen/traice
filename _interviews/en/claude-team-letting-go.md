@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:45:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: They used to see every step the AI took. Now what they mostly see is what it decides to tell them. Three engineers on the Claude Code team talk about going from watching each step to letting go.
 points:
   Experience: Once they worked with Claude in a chat app, its thinking was no longer there in front of them

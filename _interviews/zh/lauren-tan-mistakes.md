@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 12:49:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: AI 常走捷徑，還會替自己找理由。Lauren Tan 沒有一直糾正它，而是去改它工作的地方，讓同樣的錯很難再發生。
 points:
   經歷: 產品最早的幾個版本，是大約八個巨大的檔案，她只好把它們拆開

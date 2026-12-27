@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:34:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny 參與過要做好幾年的系統改版，動手前先把一切想清楚。他說在 AI 模型上面做東西很不一樣，也常看到老手想讓模型完全照自己的方式做。
 points:
   經歷: 他做過要先全部想好的大型系統，後來的 Claude Code 卻是從拿掉東西開始

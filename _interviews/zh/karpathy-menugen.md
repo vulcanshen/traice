@@ -6,7 +6,6 @@ date: 2025-04-27
 added: 2026-12-27 12:48:00 +0800
 link: https://karpathy.bearblog.dev/vibe-coding-menugen/
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy 做了一個 app，程式全部由 AI 寫，他說自己其實不太知道它怎麼運作。可是裡面有一個跟錢有關的錯，是他抓到的。
 points:
   經歷: 他幾乎沒做過網站，靠 AI 做出一個可以註冊、付款的 app

@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:50:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: One engineer used to love making systems faster. Another once spent about a day on a set of buttons. In a conversation among the Claude Code team, they talk about AI doing that work now.
 points:
   Experience: For a personal website, one of them spent about a day recreating the buttons of an old Mac system

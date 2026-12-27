@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:58:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto 第一次試 AI 寫程式，沒有覺得多厲害。後來他怕自己落後，就把工作自己做完，再逼自己讓 AI 做出一樣好的成果。
 points:
   經歷: 同一件工作，先自己做完，再想辦法讓 AI 做一遍，花的力氣超過兩倍

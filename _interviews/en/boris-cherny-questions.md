@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:41:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny says the best engineers now are the ones who ask the right questions. His colleague Katelyn Lesse adds that this rests on a base of expertise.
 points:
   Experience: Boris looked at what a colleague was having AI do, and realized he wouldn't have known how to ask for it

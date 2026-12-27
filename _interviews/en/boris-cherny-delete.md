@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:51:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: With each new model, Boris Cherny's team tries deleting all the instructions it wrote for the AI, then bringing them back one line at a time to see which ones still matter.
 points:
   Experience: When they released a new model, Opus 5, they deleted over 80 percent of the instructions built into their product

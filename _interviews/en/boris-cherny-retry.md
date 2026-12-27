@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:38:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Rewriting one piece of software in another language would have taken people over a year, by Boris Cherny's estimate. He says a colleague seems to have tried it on every new AI model, until one of them started to manage it.
 points:
   Experience: As he recalls, a colleague tried the same hard problem on every new model, and in the end AI did the rewrite in 11 days

@@ -6,7 +6,6 @@ date: 2026-02-25
 added: 2026-12-27 12:46:00 +0800
 video: WjckELpzLOU
 from: mitchell-hashimoto-pragmatic-engineer
-rss: false
 about: Mitchell Hashimoto 說，AI 對他最重要的地方，是讓他能選擇要想什麼。代價他也說得很直接，交出去的那些事，他不會累積技能。
 points:
   經歷: 以前得花兩個小時做煩人又不想學的事，現在他把那兩個小時拿去做別的

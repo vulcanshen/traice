@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 12:43:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: 一個月幾千份修改，Lauren Tan 不可能每一份都看。她改成抽樣，也談到有些事情一旦做錯就回不了頭，那時她說自己沒有答案。
 points:
   做法: 抽一些出來，看得很嚴格，找的是一再出現的壞習慣

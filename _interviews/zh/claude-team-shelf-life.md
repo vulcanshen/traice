@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:56:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: Claude Code 團隊做過一個待辦清單功能，幫 AI 把事情做完，效果很好，一年後卻消失了。三位工程師聊到，做出來的東西很快會消失是什麼情形。
 points:
   經歷: 他們做了待辦清單，幫 AI 把事情做完，正是當時需要的東西，一年後就消失了

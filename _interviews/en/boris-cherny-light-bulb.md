@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:36:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny couldn't stand the app that came with his smart light bulbs, so he had AI make a new one. Now his wife can add features to it without writing any code.
 points:
   Experience: His wife types what she wants into a form, and about thirty minutes later the app on her phone updates

@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:36:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny 受不了智慧燈泡附的 app，就請 AI 做了一個新的。後來他太太不必寫程式，也能替它加功能。
 points:
   經歷: 太太在表單寫下想要的功能，大約三十分鐘後，手機上的 app 就更新了

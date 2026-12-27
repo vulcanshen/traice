@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:41:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny 說，現在最好的工程師是問對問題的人。同事 Katelyn Lesse 接著補上一句，那要有專業的底子。
 points:
   經歷: Boris 看著同事請 AI 做的事，發現自己連問都問不出來

@@ -7,7 +7,6 @@ added: 2026-12-26 09:00:00 +0800
 length: 22 min
 video: S-sYlFiGFv8
 hub: true
-updated: 2026-12-27 15:00:00 +0800
 about: Three engineers who build AI tools talk about what they let go of over a year, and where their attention went instead. Here are the topics drawn from their conversation. Each one stands on its own.
 points:
   Experience: Some features they built were soon no longer needed, and some of the work they used to love went to AI

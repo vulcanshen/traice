@@ -6,7 +6,6 @@ date: 2026-04-29
 added: 2026-12-27 12:37:00 +0800
 video: 96jN2OCOfLs
 from: andrej-karpathy-sequoia
-rss: false
 about: 能改寫十萬行程式的 AI，卻叫你走路去洗車。Andrej Karpathy 一直想弄懂，它為什麼忽強忽弱。
 points:
   經歷: 他拿一個洗車的問題當例子，當時最好的模型會答錯

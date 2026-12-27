@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 13:00:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: Lauren Tan spent hours watching over a single AI, then realized that she was the one holding things up. The first time she let AI put its own changes into the product overnight, she was scared.
 points:
   Experience: She went from watching over one AI to letting a group of them change code while she sleeps

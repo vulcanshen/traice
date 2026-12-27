@@ -6,7 +6,6 @@ date: 2026-07-27
 added: 2026-12-27 12:31:00 +0800
 video: qyPCVqFUyDo
 from: boris-cherny-y-combinator
-rss: false
 about: Boris Cherny 學會寫程式，是因為中學時想在數學考試上作弊。數學越來越難，他也就一路學到更接近機器的語言。
 points:
   經歷: 他在計算機上學寫程式，為的是考試；到了微積分，只好再學更難的語言

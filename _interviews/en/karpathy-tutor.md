@@ -6,7 +6,6 @@ date: 2025-10-17
 added: 2026-12-27 12:42:00 +0800
 video: lXUZvyajciY
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy wanted to make a good teacher out of AI. But when he was learning Korean with a very good tutor, he almost felt there was no way he could build that.
 points:
   Experience: He learned Korean on his own, then in a small class, then with a one-on-one tutor

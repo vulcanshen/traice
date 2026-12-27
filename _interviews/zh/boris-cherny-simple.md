@@ -6,7 +6,6 @@ date: 2026-12-20
 added: 2026-12-27 12:32:00 +0800
 video: Ghu6Od2nCuA
 from: boris-cherny-katelyn-lesse-lex-fridman
-rss: false
 about: Boris Cherny 每次想替 AI 做一個優雅的設計，最後幾乎都是簡單的笨方法比較好用。他和同事 Katelyn Lesse 也談到，什麼才算漂亮。
 points:
   經歷: 團隊用過比較複雜的搜尋技術，很快發現最基本的文字搜尋就夠了

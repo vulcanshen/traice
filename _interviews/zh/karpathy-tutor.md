@@ -6,7 +6,6 @@ date: 2025-10-17
 added: 2026-12-27 12:42:00 +0800
 video: lXUZvyajciY
 from: andrej-karpathy-sequoia
-rss: false
 about: Andrej Karpathy 想用 AI 做出一位好老師。可是跟一位很好的韓文家教上課時，他幾乎覺得自己不可能做得出來。
 points:
   經歷: 他學韓文，從自學、上小班課，換到一對一家教

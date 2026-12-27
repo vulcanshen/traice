@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:56:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: The Claude Code team once built a to-do list feature to help their AI finish what it was given. It worked very well, and a year later it was gone. Three engineers talk about making things that don't stay around for long.
 points:
   Experience: They built a to-do list to help the AI finish its work, exactly what was needed at the time. A year later it had disappeared

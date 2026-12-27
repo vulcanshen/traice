@@ -6,7 +6,6 @@ date: 2026-10-03
 added: 2026-12-27 12:43:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
-rss: false
 about: With thousands of changes a month, Lauren Tan can't look at every one, so she samples. She also talks about mistakes that can't be undone, and there she says she doesn't have the answer.
 points:
   Practice: She looks at a sample, very strictly, searching for bad habits that keep coming back

@@ -6,7 +6,6 @@ date: 2026-09-02
 added: 2026-12-27 12:39:00 +0800
 video: S-sYlFiGFv8
 from: claude-code-team
-rss: false
 about: When checking a colleague's code, some people point out three little things to show they read it. In a conversation among the Claude Code team, one engineer talks about what is left for people to look at once AI handles the little things.
 points:
   Experience: One of them often saw reviewers post three little nitpicks, as a way of saying "I read this"

@@ -6,7 +6,6 @@ date: 2026-11-14
 added: 2026-12-27 12:33:00 +0800
 video: O_zcc6Xl12g
 from: lauren-tan-matt-pocock
-rss: false
 about: The title of a talk makes it sound as if everyone else's code is garbage. Go through the whole thing and Lauren Tan is talking about something else. An AI helped her come up with the title.
 points:
   Experience: She was asked for a title, didn't know what to call the talk, and had an AI help
