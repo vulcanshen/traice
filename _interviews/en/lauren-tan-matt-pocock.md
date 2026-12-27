@@ -7,6 +7,7 @@ added: 2026-12-27 12:55:53 +0800
 length: 1 h 5 min
 video: MN9dGgmLyso
 hub: true
+updated: 2026-12-27 15:00:00 +0800
 about: She went from watching over one AI to letting a group of them change code while she sleeps. Here are the topics drawn from her interviews and a talk. Each one stands on its own.
 points:
   Experience: She went from watching over one AI to being able to sleep while AI works

@@ -7,6 +7,7 @@ added: 2026-12-26 12:00:00 +0800
 length: 2 h 34 min
 video: Ghu6Od2nCuA
 hub: true
+updated: 2026-12-27 15:00:00 +0800
 about: Two engineers who build Claude talk about how they stopped writing code by hand, and where their time goes now. Here are the topics drawn from the conversation. Each one stands on its own.
 points:
   Experience: Boris really cares about code and didn't trust AI to write all of it, then noticed he hadn't opened his editor in about a month

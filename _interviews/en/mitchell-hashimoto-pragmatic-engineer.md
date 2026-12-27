@@ -7,6 +7,7 @@ added: 2026-12-26 22:32:11 +0800
 length: 1 h 58 min
 video: WjckELpzLOU
 hub: true
+updated: 2026-12-27 15:00:00 +0800
 about: Mitchell Hashimoto went from not believing in AI to keeping one busy whenever he works, while turning away the careless AI work other people send him. Here are the topics drawn from his interview. Each one stands on its own.
 points:
   Experience: Before he believed in AI, he made himself do the same work twice
