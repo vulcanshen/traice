@@ -3,7 +3,7 @@ title: 同樣的錯一再出現，該改的是誰？
 people: [Lauren Tan]
 show: Matt Pocock
 date: 2026-10-03
-added: 2026-12-27 12:54:00 +0800
+added: 2026-12-27 12:49:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
 rss: false

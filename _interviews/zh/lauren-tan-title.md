@@ -3,7 +3,7 @@ title: 一個刺眼的標題，和她真正說的話，差了多少？
 people: [Lauren Tan]
 show: AI Engineer
 date: 2026-11-14
-added: 2026-12-27 12:51:00 +0800
+added: 2026-12-27 12:33:00 +0800
 video: O_zcc6Xl12g
 from: lauren-tan-matt-pocock
 rss: false

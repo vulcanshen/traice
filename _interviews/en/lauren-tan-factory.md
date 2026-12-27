@@ -3,7 +3,7 @@ title: Does setting up your tools count as getting something done?
 people: [Lauren Tan]
 show: Matt Palmer
 date: 2026-12-11
-added: 2026-12-27 12:52:00 +0800
+added: 2026-12-27 12:54:00 +0800
 video: 7_kbBlaCQ9k
 from: lauren-tan-matt-pocock
 rss: false

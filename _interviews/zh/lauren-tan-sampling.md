@@ -3,7 +3,7 @@ title: 沒辦法每一樣都親自看，要怎麼放心？
 people: [Lauren Tan]
 show: Matt Pocock
 date: 2026-10-03
-added: 2026-12-27 12:53:00 +0800
+added: 2026-12-27 12:43:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
 rss: false

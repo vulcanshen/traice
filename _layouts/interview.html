@@ -26,7 +26,7 @@ layout: default
   {% if page.notes %}<section class="notes">
     <h2>{{ t.notes }}</h2>
     <ul>{% for n in page.notes %}
-      <li>{{ n }}</li>{% endfor %}
+      <li>{{ n | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
     </ul>
   </section>{% endif %}
   <script src="https://giscus.app/client.js"

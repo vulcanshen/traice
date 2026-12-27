@@ -3,7 +3,7 @@ title: 什麼時候，才敢放手讓 AI 自己做？
 people: [Lauren Tan]
 show: Matt Pocock
 date: 2026-10-03
-added: 2026-12-27 12:55:00 +0800
+added: 2026-12-27 13:00:00 +0800
 video: MN9dGgmLyso
 from: lauren-tan-matt-pocock
 rss: false
