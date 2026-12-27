@@ -91,4 +91,5 @@
 - 看不出是誰說的就寫「其中一位」，英文用 they，不要猜性別
 - 講者談自家產品，要在「留意」寫明
 - 每次新增都要確認中英文 RSS（`feed.xml`、`en/feed.xml`）第一則就是新文章，合併上線後再確認一次。RSS 由 `_interviews` 自動產生，不用手改
+- **每次上線前都要檢查 RSS**，只改版型或舊文章也一樣：先在本機建好網站，跑 `python3 -I tools/check_feed.py <網站資料夾>`，中英文都通過才能合併；有問題就先修好。再打開改過的那幾則，看內容在閱讀 app 裡讀起來完不完整，不能只看則數和標題。上線後用 `python3 -I tools/check_feed.py https://vulcanshen.github.io/traice` 再跑一次
 - 發布前要經過人看過：新文章一律開 PR，不直接 push 到 `main`
