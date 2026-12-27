@@ -7,6 +7,7 @@ added: 2026-12-26 22:32:11 +0800
 length: 1 小時 58 分
 video: WjckELpzLOU
 hub: true
+updated: 2026-12-27 15:00:00 +0800
 about: Mitchell Hashimoto 從不相信 AI，走到工作時盡量都有 AI 在旁邊做事，同時也得擋下別人用 AI 隨手做出來的東西。這裡列出從他的訪談裡整理出來的主題，每一篇都可以單獨讀。
 points:
   經歷: 他還不相信 AI 的時候，逼自己把同一件工作做兩遍

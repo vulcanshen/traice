@@ -5,15 +5,15 @@
 <id>{{ page.url | absolute_url }}</id>
 <link rel="self" type="application/atom+xml" href="{{ page.url | absolute_url }}"/>
 <link rel="alternate" type="text/html" href="{{ t.root | absolute_url }}"/>
-<updated>{{ items.first.added | date_to_xmlschema }}</updated>
+<updated>{{ items.first.updated | default: items.first.added | date_to_xmlschema }}</updated>
 <author><name>{{ site.title }}</name></author>
 {% for item in items limit: 20 %}<entry>
 <title>{{ item.title | xml_escape }}</title>
 <id>{{ item.url | absolute_url }}</id>
 <link rel="alternate" type="text/html" href="{{ item.url | absolute_url }}"/>
 <published>{{ item.added | date_to_xmlschema }}</published>
-<updated>{{ item.added | date_to_xmlschema }}</updated>
+<updated>{{ item.updated | default: item.added | date_to_xmlschema }}</updated>
 <summary>{{ item.people | join: t.sep | xml_escape }}, {{ item.show | xml_escape }}{{ t.colon }}{{ item.about | xml_escape }}</summary>
-<content type="html">{% capture body %}<p>{{ item.open }}</p>{{ item.content | markdownify }}{% if item.ask.first %}<h2>{{ t.ask }}</h2><p>{{ t.ask_intro }}</p><ol>{% for q in item.ask %}<li>{{ q }}</li>{% endfor %}</ol>{% else %}<p>{{ t.ask }}{{ t.colon }}{{ item.ask }}</p>{% endif %}{% endcapture %}{{ body | xml_escape }}</content>
+<content type="html">{% capture body %}<p>{{ item.open }}</p>{{ item.content | markdownify }}{% if item.hub %}{% assign topics = site.interviews | where: "lang", page.lang | where: "from", item.slug | sort: "added" | reverse %}<ul>{% for i in topics %}<li><a href="{{ i.url | absolute_url }}">{{ i.title }}</a><br>{{ i.about }}</li>{% endfor %}</ul>{% elsif item.ask.first %}<h2>{{ t.ask }}</h2><p>{{ t.ask_intro }}</p><ol>{% for q in item.ask %}<li>{{ q }}</li>{% endfor %}</ol>{% else %}<p>{{ t.ask }}{{ t.colon }}{{ item.ask }}</p>{% endif %}{% if item.notes %}<h2>{{ t.notes }}</h2><ul>{% for n in item.notes %}<li>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>{% endif %}{% endcapture %}{{ body | xml_escape }}</content>
 </entry>
 {% endfor %}</feed>
