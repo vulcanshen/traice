@@ -17,6 +17,10 @@ open: "What do you do when there's more than you can look at? Stop everything an
 ask:
   - If you couldn't check everything yourself, which things would you still insist on seeing?
   - In your work or your life, which doors only open one way?
+notes:
+  - "The figure of 2,500 and the way she works are her own account, and we have no way to verify them. She is talking about her employer's product."
+  - "The three answers don't necessarily conflict. Nor do they prove that her thinking changed over time, since the date something was posted isn't the date it was recorded."
+  - "We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context."
 ---
 
 Lauren Tan is a software engineer who works on Grok Bot, an AI assistant. When Matt Pocock interviewed her in the fall of 2026, he mentioned a talk in which she told how she had used AI to ship 2,500 code changes in one month ([1:13](https://youtu.be/MN9dGgmLyso?t=73)). She likes to compare this kind of work to running a kitchen, so he asked whether she had tasted all 2,500 of those dishes as they went past. He assumed the answer was some version of no ([49:20](https://youtu.be/MN9dGgmLyso?t=2960)).
@@ -45,18 +49,9 @@ Does a person still need to read the code? Her emphasis shifts from one occasion
 
 In this interview she talks about sampling. In a talk posted in November, she says that because their codebase is good enough, most of the product code her team lands no longer really requires deep review by a person ([16:49](https://youtu.be/O_zcc6Xl12g?t=1009)). On the podcast Latent Space, in an episode released in December, she says that part of why her team can move so fast is that they actually read some of the code and think about its architecture ([17:02](https://youtu.be/wyM8cSv85hk?t=1022)).
 
-## Let's think about that
+## Hmm…
+{: .pause}
 
 These are the editor's thoughts. Lauren didn't say them.
 
-These three answers don't necessarily conflict. But hearing only one of them would leave you with quite a different impression.
-
-Sampling is a good way to find mistakes that keep happening, because a few looks will turn them up. A mistake that happens once but has serious consequences could easily slip past. She does have checking AIs in front. Whether they could miss the same kind of mistake, she didn't say.
-
-So perhaps how much to sample isn't the only question. It also matters whether a mistake can be undone. Her approach grew up in software, where it seems most mistakes can be. What happens when it's moved somewhere else, we don't know. We think the moment when she said she didn't have the answer is as worth remembering as her method.
-
-## Notes
-
-- The figure of 2,500 and the way she works are her own account, and we have no way to verify them. She is talking about her employer's product.
-- The date something was posted isn't the date it was recorded, so the three answers don't necessarily show a change over time.
-- We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context.
+A mistake that keeps happening will probably turn up after a few spot checks. One that happens only once but has serious consequences could slip past. She does have other AIs check the work before it ships. She didn't say whether they could miss the same kind of mistake.

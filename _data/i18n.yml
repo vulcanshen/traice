@@ -20,6 +20,7 @@ zh:
   for: 適合你，如果
   sep: 、
   ask: 換你想想
+  notes: 備註
   ask_intro: 這些是訪談裡聊到的問題。講者說了自己的想法，你呢？
   reply_note: 想法可以寫在下面。需要 GitHub 帳號，留言會公開，中英文版的讀者都看得到。
   giscus: zh-TW
@@ -52,6 +53,7 @@ en:
   for: "This one is for you if "
   sep: ", "
   ask: Your turn
+  notes: Notes
   ask_intro: These questions come up in the interview. You have read what the speaker thinks. What about you?
   reply_note: Share your thoughts below. You'll need a GitHub account, and comments are public and shared with the Chinese edition.
   giscus: en

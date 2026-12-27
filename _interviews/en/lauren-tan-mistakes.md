@@ -17,6 +17,9 @@ open: "You've explained the same thing for the third time, and it still comes ba
 ask:
   - Is there a mistake you've corrected many times without looking at why it's so easy to make?
   - Where it's hard to go wrong, how do people learn to tell good work from bad?
+notes:
+  - "The company Lauren works for makes Cursor and Grok Bot, so she is talking about its own products."
+  - "We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context."
 ---
 
 Lauren Tan is a software engineer who works on an AI assistant called Grok Bot. In her experience, even the most advanced AI models tend to take shortcuts and do the easy thing. So a lot of what she builds comes from one question: how do you make the easy thing the right thing ([6:16](https://youtu.be/MN9dGgmLyso?t=376))?
@@ -39,17 +42,9 @@ In a talk, she compared a body of code to a garden. AI copies what it sees, so a
 
 She also noticed something that surprised her. AI was using comments, the notes people leave beside code, to justify not doing the right thing. Comments also go stale, and people rarely read them, so her team banned 99% of them ([8:22](https://youtu.be/O_zcc6Xl12g?t=502)). Now, when the AI gets something wrong, an automatic check tells it to go and fix the real problem ([9:02](https://youtu.be/O_zcc6Xl12g?t=542)).
 
-## Let's think about that
+## Hmm…
+{: .pause}
 
 These are the editor's thoughts. Lauren didn't say them.
 
-As we see it, she traded one question for another: not how to get the AI to listen, but how to make a place where it's hard to go wrong. Seen that way, a mistake isn't only somebody's fault. It's also a clue about what isn't ready yet.
-
-But there's another side to this. She knew which checks to set up because, on an earlier product, Cursor, she had read the code and pored over performance charts herself to find out why it was slow ([13:50](https://youtu.be/oUxt3qG3QvE?t=830)). On a live stream, she also said that taste, the sense of what good work looks like, comes from making a lot of mistakes ([16:37](https://youtu.be/7_kbBlaCQ9k?t=997)). If newcomers start out where it's hard to go wrong, where will they get that experience?
-
-She has said that people can learn from watching the mistakes AI makes ([1:04:35](https://youtu.be/7_kbBlaCQ9k?t=3875)). Whether that's enough to build judgment, we don't know.
-
-## Notes
-
-- The company Lauren works for makes Grok Bot, so she is talking about its own product.
-- We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context.
+She has said the checks in Grok Bot were inspired by her time working on Cursor, the product she worked on before it, when she read the code and pored over performance charts herself to find out why it was slow ([13:50](https://youtu.be/oUxt3qG3QvE?t=830)). Newcomers who start out where it's hard to go wrong may never get that experience. She has said that people can learn from watching the mistakes AI makes ([1:04:35](https://youtu.be/7_kbBlaCQ9k?t=3875)). Whether that's enough, we don't know.

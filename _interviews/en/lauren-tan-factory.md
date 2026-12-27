@@ -17,6 +17,9 @@ open: "You switched to a new notes app, rearranged your to-do list, and spent an
 ask:
   - When you spend time on your tools and routines, how do you tell when it's helping the work and when it has taken the work's place?
   - If you took all the tools away, what is it you really want to make?
+notes:
+  - "The company Lauren and Matt Palmer work for makes AI tools of this kind. Parts of the stream present its products, and we've left those out."
+  - "We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context."
 ---
 
 Lauren Tan is a software engineer with the equivalent of more than ten AI "chiefs of staff," each in charge of its own area, working around the clock ([52:14](https://youtu.be/MN9dGgmLyso?t=3134)). Lately, setups like this have been called "software factories," and many people would love to build one. She talked about it with a colleague, Matt Palmer, on a live stream posted in December 2026.
@@ -41,17 +44,9 @@ On the podcast Latent Space, she called this "productivity theater." You work on
 
 Then someone added that if you learn from it, and it changes how you do things, it wasn't a waste ([57:53](https://youtu.be/wyM8cSv85hk?t=3473)).
 
-## Let's think about that
+## Hmm…
+{: .pause}
 
 These are the editor's thoughts. Lauren didn't say them.
 
-What makes arranging your tools so hard to judge is that it feels a lot like work. It takes thought, it tires you out, and you feel you've accomplished something at the end.
-
-Her own story isn't so clear-cut, either. Early in the year, partway through a toy project, she went off to work out how to make her AI more efficient ([3:04](https://youtu.be/MN9dGgmLyso?t=184)). By her later standard, that looks a bit like getting sidetracked. Yet what she wrote then became the basis of pstack, the set of tools she has made public ([3:39](https://youtu.be/MN9dGgmLyso?t=219)).
-
-So it may be hard to know, at the time, whether we're preparing or avoiding. On the live stream she put it simply: what does your factory produce ([1:07:21](https://youtu.be/7_kbBlaCQ9k?t=4041))? It's just that some answers take a while to show.
-
-## Notes
-
-- The company Lauren and Matt Palmer work for makes AI tools of this kind. Parts of the stream present its products, and we've left those out.
-- We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context.
+Early in the year, partway through a toy project, she went off to work out how to make her AI more efficient ([3:04](https://youtu.be/MN9dGgmLyso?t=184)). It looks a bit like getting sidetracked. Yet what she wrote at the time later became the basis of pstack, the set of tools she has made public ([3:39](https://youtu.be/MN9dGgmLyso?t=219)). In the moment, it can be hard to tell whether we're preparing for the work or avoiding it.

@@ -85,3 +85,10 @@ footer{margin-top:4.5rem;padding:1.5rem 0 2.5rem;border-top:1px solid var(--line
 @media (max-width:40rem){.wrap{padding-left:1.1rem;padding-right:1.1rem}.hero{padding:2.5rem 0 2rem}.top .wrap{column-gap:.5rem}.top nav{gap:0;margin-left:-.4rem;font-size:.88rem}.top nav a{padding:.4rem}.top nav .lang{padding:.4rem .55rem;margin-left:.3rem}.card{padding:1.3rem 1.25rem 1rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 h1,.card h2{word-break:keep-all}
+
+/* 停頓：讀完紀錄之後，先安靜一下 */
+.body h2.pause{margin:2.75rem 0 2rem;padding:0;border:0;text-align:center;font-weight:400;opacity:.6}
+.notes{margin:2rem 0 0;color:var(--soft);font-size:.92rem}
+.notes h2{margin:0;font-size:1rem}
+.notes ul{margin:.4rem 0 0;padding-left:1.25em}
+.notes li+li{margin-top:.3rem}

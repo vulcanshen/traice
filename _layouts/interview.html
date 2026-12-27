@@ -23,6 +23,12 @@ layout: default
     </ol>{% else %}<p>{{ page.ask }}</p>{% endif %}
     <p class="note">{{ t.reply_note }}</p>
   </section>
+  {% if page.notes %}<section class="notes">
+    <h2>{{ t.notes }}</h2>
+    <ul>{% for n in page.notes %}
+      <li>{{ n }}</li>{% endfor %}
+    </ul>
+  </section>{% endif %}
   <script src="https://giscus.app/client.js"
     data-repo="vulcanshen/traice" data-repo-id="R_kgDOWigw9A"
     data-category="Announcements" data-category-id="DIC_kwDOWigw9M4DOavH"

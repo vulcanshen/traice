@@ -17,6 +17,9 @@ open: "Some titles tell you at a glance that they're going to make you angry, so
 ask:
   - Is there someone you know only from a headline, and have never really heard out?
   - When something isn't good enough, do you think first about who made it, or about how to make it better?
+notes:
+  - "The number of changes and the percentage that were reverted are her own figures, and we have no way to verify them. She is talking about her employer's product."
+  - "We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context."
 ---
 
 In November 2026, a talk by the software engineer Lauren Tan went up on YouTube under the title "All Code Is Slop (Except Mine)." Slop is slang for sloppy, low-quality work, often made by AI. From the title alone, it would be easy to think she was insulting everyone else's work.
@@ -39,19 +42,9 @@ She made a public set of tools called pstack. In its [description](https://githu
 
 The talk has some big numbers, too. She says her team shipped 11,000 changes in the month before ([13:40](https://youtu.be/O_zcc6Xl12g?t=820)), and that the share that later had to be reverted was holding steady at about half a percent ([14:25](https://youtu.be/O_zcc6Xl12g?t=865)). On Latent Space she added that maybe less than 20% of the changes went to new features. The rest was fixing, polishing, and making the product faster and more reliable ([15:37](https://youtu.be/wyM8cSv85hk?t=937)).
 
-## Let's think about that
+## Hmm…
+{: .pause}
 
 These are the editor's thoughts. Lauren didn't say them.
 
-The title may have been something like a hook. In the talk, she sets up the insult and then turns it around. On its own, the title gives you only the insult.
-
-A title like that costs something in two ways. People who click may listen in anger, and hear only what they expected. People who don't click may remember someone who said everyone else's code was garbage, though that isn't what she meant in the talk.
-
-Still, we can't say the title did nothing useful. It may be the reason some people clicked and heard her out.
-
-It made us wonder how we come to know what other people think. How much of it comes from hearing them out, and how much from a single line? This piece is only our own summary. The talk is seventeen minutes long. If you're curious, you could listen for yourself and see whether we got it right.
-
-## Notes
-
-- The number of changes and the share reverted are her own figures, and we have no way to verify them. She is talking about her employer's product.
-- We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context.
+In the talk, the title starts out as an insult, and then she turns it around. On its own, all you get is the insult. People who don't click may remember someone who said everyone else's code was garbage. Then again, it may be the reason some people clicked and heard her out.

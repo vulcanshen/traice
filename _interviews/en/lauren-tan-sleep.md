@@ -17,6 +17,11 @@ open: "You've handed the work to AI, and somehow you aren't any less busy, becau
 ask:
   - When you hand something off, what do you need to see before you can walk away?
   - How much of what you do each day is really carrying messages between two sides?
+notes:
+  - "The company Lauren works for makes Cursor and Grok Bot, and she made the tool she mentions, pstack, herself."
+  - "The captions garble the word she used for the thing she was afraid of causing. From the context, we took it to be \"SEV,\" a serious incident."
+  - "She links her better sleep to this way of working. But in that same year she also took a month off and changed jobs, and the interviews and talks we drew on don't show how much each of these contributed."
+  - "We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context."
 ---
 
 Lauren Tan is a software engineer who worked at Meta on React, a tool many websites use to build what you see on screen. In an interview with Matt Pocock in the fall of 2026, she said that after leaving Meta, feeling kind of burnt out, she took a month off. And what do you do when you're burnt out? She answered her own question: of course, you start a new side project ([2:14](https://youtu.be/MN9dGgmLyso?t=134)).
@@ -45,16 +50,9 @@ These days, before any change goes in, checking AIs try it out, look for problem
 
 She also said it's very hard to get here, and she doesn't want to sell it as something you can easily have by using pstack, the set of tools she made ([51:23](https://youtu.be/MN9dGgmLyso?t=3083)). In a later talk, she said it took her six months, and that it would take others much less time ([1:43](https://youtu.be/O_zcc6Xl12g?t=103)).
 
-## Let's think about that
+## Hmm…
+{: .pause}
 
 These are the editor's thoughts. Lauren didn't say them.
 
-It would be easy to read this as a story about AI curing exhaustion. She herself tells it as an example of how AI can help people do what they enjoy ([54:21](https://youtu.be/wyM8cSv85hk?t=3261)). But in that same year she also took a month off, changed jobs, and found work she was excited about. How much each of these mattered, the interviews and talks we drew on don't show.
-
-With AI running all night, there's a whole night's history waiting in the morning. For her, that means being able to sleep. Someone else might lie awake thinking about it. Whether letting go feels like relief or like one more worry may depend on more than how reliable the AI is. It may also depend on what each of us needs in order to feel at ease.
-
-## Notes
-
-- The company Lauren works for makes Cursor and Grok Bot, and she made the tool she mentions, pstack, herself.
-- The word she used for what she was afraid of causing isn't clear in the captions. From the context, we took it to be "SEV," a serious incident.
-- We worked from YouTube's automatic captions and had no official transcript. The captions don't mark who is speaking, so we judged that from context.
+With AI running all night, there's a full record of its work waiting in the morning. She can sleep while it runs. Someone else might lie awake thinking about it. Whether letting go feels like relief or like one more worry may depend on more than how reliable the AI is.
