@@ -13,7 +13,7 @@ body:lang(en){font-family:Literata,"LXGW WenKai TC",Georgia,serif;font-size:1.12
 .top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 1.5rem;padding-top:.6rem;padding-bottom:.6rem}
 .mark{font-family:Literata,Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none}
-.mark b{color:var(--pen)}
+.ai-mark{height:.762em;width:.762em;margin:0 .07em;fill:none;overflow:visible;stroke:var(--pen);stroke-linecap:round;stroke-linejoin:round}
 .top nav{display:flex;align-items:center;gap:.25rem;font-size:.95rem}
 .top nav a{white-space:nowrap;padding:.4rem .7rem;border-radius:6px;color:var(--ink);text-decoration:none}
 .top nav a:hover,.top nav a[aria-current]{background:color-mix(in srgb,var(--pen) 11%,transparent);color:var(--pen)}
