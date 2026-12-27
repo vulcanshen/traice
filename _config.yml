@@ -14,4 +14,4 @@ defaults:
     values: { lang: zh, layout: interview, permalink: "/interviews/:name/" }
   - scope: { path: _interviews/en, type: interviews }
     values: { lang: en, layout: interview, permalink: "/en/interviews/:name/" }
-exclude: [README.md, CLAUDE.md, vendor]
+exclude: [README.md, CLAUDE.md, tools, vendor]

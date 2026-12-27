@@ -6,7 +6,7 @@ layout: default
 <article>
   <h1>{{ page.title }}</h1>
   <p class="meta">{{ page.people | join: t.sep }}<br>{{ page.show }}, {{ page.date | date: "%Y-%m-%d" }}{% if page.length %}, {{ page.length }}{% endif %}</p>
-  <p><a class="btn" href="{% if page.link %}{{ page.link }}{% else %}https://www.youtube.com/watch?v={{ page.video }}{% endif %}">{% if page.link %}{{ t.source }}{% else %}{{ t.watch }}{% endif %}</a></p>
+  <p><a class="btn" target="_blank" rel="noopener" href="{% if page.link %}{{ page.link }}{% else %}https://www.youtube.com/watch?v={{ page.video }}{% endif %}">{% if page.link %}{{ t.source }}{% else %}{{ t.watch }}{% endif %}</a></p>
   <p class="open">{{ page.open }}</p>
   <div class="body">{{ content }}</div>
 </article>
@@ -14,7 +14,10 @@ layout: default
 <div class="column">
   <section class="ask">
     <h2>{{ t.ask }}</h2>
-    <p>{{ page.ask }}</p>
+    {% if page.ask.first %}<p>{{ t.ask_intro }}</p>
+    <ol>{% for q in page.ask %}
+      <li>{{ q }}</li>{% endfor %}
+    </ol>{% else %}<p>{{ page.ask }}</p>{% endif %}
     <p class="note">{{ t.reply_note }}</p>
   </section>
   <script src="https://giscus.app/client.js"
@@ -32,7 +35,26 @@ layout: default
 </section>
 </div>
 <script>
-const heads=document.querySelectorAll('.body h2'),toc=document.querySelector('.toc');
-heads.forEach((h,i)=>{h.id='s'+i;const a=document.createElement('a');a.href='#s'+i;a.textContent=h.textContent;const li=document.createElement('li');li.append(a);toc.querySelector('ul').append(li)});
+const heads=[...document.querySelectorAll('.body h2,.body h3')],toc=document.querySelector('.toc'),nav=toc.querySelector('nav');
+let part=-1,sub=0,now;
+const links=heads.map(h=>{
+  const top=h.tagName=='H2';
+  if(top){part++;sub=0}
+  h.id='s'+part+(top?'':'-'+(++sub));
+  const li=document.createElement('li'),a=document.createElement('a');
+  a.href='#'+h.id;a.textContent=h.textContent;if(!top)a.className='sub';
+  li.append(a);toc.querySelector('ul').append(li);return a});
 toc.hidden=!heads.length;
+const mark=()=>{
+  const a=links[heads.filter(h=>h.getBoundingClientRect().top<200).length-1];
+  if(a==now)return;
+  if(now)now.removeAttribute('aria-current');
+  now=a;
+  const i=links.indexOf(a);let up=i;while(up>0&&links[up].className.includes('sub'))up--;
+  links.forEach((l,k)=>l.classList.toggle('in',k==up&&k!=i));
+  if(!a)return;
+  a.setAttribute('aria-current','true');
+  const n=nav.getBoundingClientRect(),r=a.getBoundingClientRect();
+  if(r.top<n.top+40||r.bottom>n.bottom-40)nav.scrollTop+=r.top-n.top-n.height/2};
+addEventListener('scroll',mark,{passive:true});mark();
 </script>

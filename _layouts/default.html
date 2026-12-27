@@ -19,7 +19,7 @@
     <a class="lang" href="{{ other | relative_url }}">{{ t.switch }}</a>
   </nav>
 </div></header>
-<main class="wrap">{{ content }}</main>
+{% assign same_tab = '<a href="http' %}{% assign new_tab = '<a target="_blank" rel="noopener" href="http' %}<main class="wrap">{{ content | replace: same_tab, new_tab }}</main>
 <footer><div class="wrap"><a href="{{ sub_url | relative_url }}">{{ t.rss }}</a><br>{{ t.footer }}</div></footer>
 </body>
 </html>
