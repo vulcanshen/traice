@@ -12,7 +12,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="mark" href="{{ t.root | relative_url }}" aria-label="trAIce">tr<svg class="ai-mark" viewBox="-.4 -.4 4.8 4.8" aria-hidden="true"><path d="M0 4V1.2A1.2 1.2 0 0 1 1.2 0H1.3A1.2 1.2 0 0 1 2.5 1.2V2.8M0 1.95H2.5M2.5 4h0M4 0h0M4 1.2V4"/></svg>ce</a>
+  <a class="mark" href="{{ t.root | relative_url }}" aria-label="trAIce">tr<svg class="ai-mark" viewBox="-.4 -.4 4.8 4.8" stroke-width=".8" aria-hidden="true"><path d="M-5.8 6H-1A1 1 0 0 0 0 5V1.2A1.2 1.2 0 0 1 1.2 0H1.3A1.2 1.2 0 0 1 2.5 1.2V2.8M0 1.95H2.5M2.5 4h0M4 0h0M4 1.2V4M7.7 0H10.8"/><path stroke-width=".66" d="M2.5 5.15h0M2.5 6.2h0M5.2 0h0M6.4 0h0"/></svg>ce</a>
   <nav>
     {% assign all_url = t.root | append: 'archive/' %}{% assign about_url = t.root | append: 'about/' %}{% assign sub_url = t.root | append: 'subscribe/' %}<a href="{{ all_url | relative_url }}"{% if page.url == all_url %} aria-current="page"{% endif %}>{{ t.nav_all }}</a>
     <a href="{{ about_url | relative_url }}"{% if page.url == about_url %} aria-current="page"{% endif %}>{{ t.about }}</a>
